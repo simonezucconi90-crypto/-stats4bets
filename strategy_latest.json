@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T02:57:52.978329+00:00",
-  "engine_signature": "0ba15c60eaaa76f4e71acdbff384c2f3ed10be664bc4af4589ed4cb4602c9972",
-  "closed_matches": 1484,
-  "snapshot_count": 189,
+  "generated_at": "2026-11-30T17:26:21.425467+00:00",
+  "engine_signature": "be73c737710f9029f8af202b917ebe0ac3971c4b997723cc21e518093e071cca",
+  "closed_matches": 1485,
+  "snapshot_count": 190,
   "history_result": {
     "ok": true,
     "saved": true,
@@ -26,8 +26,8 @@
       "ROI %": 20.33,
       "Utile medio / giocata €": 4.07,
       "Rendimento medio su puntata %": 20.33,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 19.31,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 19.28,
       "Profitto / 100€": 20.33,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -55,8 +55,8 @@
       "ROI %": 20.09,
       "Utile medio / giocata €": 4.02,
       "Rendimento medio su puntata %": 20.09,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 19.07,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 19.03,
       "Profitto / 100€": 20.09,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -84,8 +84,8 @@
       "ROI %": 19.33,
       "Utile medio / giocata €": 3.87,
       "Rendimento medio su puntata %": 19.33,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 18.31,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 18.27,
       "Profitto / 100€": 19.33,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -113,8 +113,8 @@
       "ROI %": 19.02,
       "Utile medio / giocata €": 3.8,
       "Rendimento medio su puntata %": 19.02,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 18.0,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 17.96,
       "Profitto / 100€": 19.02,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -142,8 +142,8 @@
       "ROI %": 18.69,
       "Utile medio / giocata €": 3.74,
       "Rendimento medio su puntata %": 18.69,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 17.67,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 17.63,
       "Profitto / 100€": 18.69,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -154,7 +154,7 @@
       "Partite verifica": 35,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 18.87
+      "Punteggio": 18.86
     },
     {
       "ID": "S14040",
@@ -171,8 +171,8 @@
       "ROI %": 18.69,
       "Utile medio / giocata €": 3.74,
       "Rendimento medio su puntata %": 18.69,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 17.67,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 17.63,
       "Profitto / 100€": 18.69,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -183,7 +183,7 @@
       "Partite verifica": 35,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 18.87
+      "Punteggio": 18.86
     },
     {
       "ID": "S14972",
@@ -200,8 +200,8 @@
       "ROI %": 18.69,
       "Utile medio / giocata €": 3.74,
       "Rendimento medio su puntata %": 18.69,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 17.67,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 17.63,
       "Profitto / 100€": 18.69,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -212,7 +212,7 @@
       "Partite verifica": 35,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 18.87
+      "Punteggio": 18.86
     },
     {
       "ID": "S15088",
@@ -229,8 +229,8 @@
       "ROI %": 17.77,
       "Utile medio / giocata €": 3.55,
       "Rendimento medio su puntata %": 17.77,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 16.75,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 16.71,
       "Profitto / 100€": 17.77,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -241,7 +241,7 @@
       "Partite verifica": 32,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 17.79
+      "Punteggio": 17.78
     },
     {
       "ID": "S03926",
@@ -258,8 +258,8 @@
       "ROI %": 14.44,
       "Utile medio / giocata €": 2.89,
       "Rendimento medio su puntata %": 14.44,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 13.42,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 13.39,
       "Profitto / 100€": 14.44,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -287,8 +287,8 @@
       "ROI %": 14.44,
       "Utile medio / giocata €": 2.89,
       "Rendimento medio su puntata %": 14.44,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 13.42,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 13.39,
       "Profitto / 100€": 14.44,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -316,8 +316,8 @@
       "ROI %": 7.49,
       "Utile medio / giocata €": 1.5,
       "Rendimento medio su puntata %": 7.49,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 6.47,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 6.43,
       "Profitto / 100€": 7.49,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -345,8 +345,8 @@
       "ROI %": 13.71,
       "Utile medio / giocata €": 2.74,
       "Rendimento medio su puntata %": 13.71,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 12.68,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 12.65,
       "Profitto / 100€": 13.71,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -358,35 +358,6 @@
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
       "Punteggio": 16.2
-    },
-    {
-      "ID": "S10860",
-      "Strategia": "CAL=VE + C.AFF. comparazioni ≥501 + Quota scesa >=5%",
-      "Partite": 138,
-      "Max partite in un giorno": 8,
-      "Attendibilità": "🟢 Abbastanza solida",
-      "Vinte": 111,
-      "Perse": 27,
-      "Win rate %": 80.43,
-      "Quota media": 1.4,
-      "Puntato €": 2760.0,
-      "Profitto €": 331.8,
-      "ROI %": 12.02,
-      "Utile medio / giocata €": 2.4,
-      "Rendimento medio su puntata %": 12.02,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 11.0,
-      "Profitto / 100€": 12.02,
-      "Max perdite consecutive": 2,
-      "Blocchi positivi": "3/3",
-      "Stabilità %": 100.0,
-      "Peggior ROI blocco %": 4.61,
-      "ROI ricerca %": 10.88,
-      "ROI verifica %": 14.64,
-      "Partite verifica": 42,
-      "Validata": "✅",
-      "Affidabilità campione %": 100.0,
-      "Punteggio": 16.11
     },
     {
       "ID": "S04323",
@@ -403,8 +374,8 @@
       "ROI %": 22.27,
       "Utile medio / giocata €": 4.45,
       "Rendimento medio su puntata %": 22.27,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 21.25,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 21.21,
       "Profitto / 100€": 22.27,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -432,8 +403,8 @@
       "ROI %": 22.27,
       "Utile medio / giocata €": 4.45,
       "Rendimento medio su puntata %": 22.27,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 21.25,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 21.21,
       "Profitto / 100€": 22.27,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -444,6 +415,35 @@
       "Partite verifica": 25,
       "Validata": "✅",
       "Affidabilità campione %": 81.0,
+      "Punteggio": 16.1
+    },
+    {
+      "ID": "S10860",
+      "Strategia": "CAL=VE + C.AFF. comparazioni ≥501 + Quota scesa >=5%",
+      "Partite": 138,
+      "Max partite in un giorno": 8,
+      "Attendibilità": "🟢 Abbastanza solida",
+      "Vinte": 111,
+      "Perse": 27,
+      "Win rate %": 80.43,
+      "Quota media": 1.4,
+      "Puntato €": 2760.0,
+      "Profitto €": 331.8,
+      "ROI %": 12.02,
+      "Utile medio / giocata €": 2.4,
+      "Rendimento medio su puntata %": 12.02,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 10.96,
+      "Profitto / 100€": 12.02,
+      "Max perdite consecutive": 2,
+      "Blocchi positivi": "3/3",
+      "Stabilità %": 100.0,
+      "Peggior ROI blocco %": 4.61,
+      "ROI ricerca %": 10.88,
+      "ROI verifica %": 14.64,
+      "Partite verifica": 42,
+      "Validata": "✅",
+      "Affidabilità campione %": 100.0,
       "Punteggio": 16.1
     },
     {
@@ -461,8 +461,8 @@
       "ROI %": 14.8,
       "Utile medio / giocata €": 2.96,
       "Rendimento medio su puntata %": 14.8,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 13.78,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 13.74,
       "Profitto / 100€": 14.8,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -473,7 +473,7 @@
       "Partite verifica": 29,
       "Validata": "✅",
       "Affidabilità campione %": 94.0,
-      "Punteggio": 16.07
+      "Punteggio": 16.06
     },
     {
       "ID": "S06057",
@@ -490,8 +490,8 @@
       "ROI %": 14.8,
       "Utile medio / giocata €": 2.96,
       "Rendimento medio su puntata %": 14.8,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 13.78,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 13.74,
       "Profitto / 100€": 14.8,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -502,7 +502,7 @@
       "Partite verifica": 29,
       "Validata": "✅",
       "Affidabilità campione %": 94.0,
-      "Punteggio": 16.07
+      "Punteggio": 16.06
     },
     {
       "ID": "S04325",
@@ -519,8 +519,8 @@
       "ROI %": 11.78,
       "Utile medio / giocata €": 2.36,
       "Rendimento medio su puntata %": 11.78,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 10.76,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 10.72,
       "Profitto / 100€": 11.78,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -531,7 +531,7 @@
       "Partite verifica": 58,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 15.98
+      "Punteggio": 15.97
     },
     {
       "ID": "S06393",
@@ -548,8 +548,8 @@
       "ROI %": 11.78,
       "Utile medio / giocata €": 2.36,
       "Rendimento medio su puntata %": 11.78,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 10.76,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 10.72,
       "Profitto / 100€": 11.78,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -560,7 +560,7 @@
       "Partite verifica": 58,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 15.98
+      "Punteggio": 15.97
     },
     {
       "ID": "S10194",
@@ -577,8 +577,8 @@
       "ROI %": 11.39,
       "Utile medio / giocata €": 2.28,
       "Rendimento medio su puntata %": 11.39,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 10.37,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 10.34,
       "Profitto / 100€": 11.39,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -589,7 +589,7 @@
       "Partite verifica": 42,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 15.62
+      "Punteggio": 15.61
     },
     {
       "ID": "S01254",
@@ -606,8 +606,8 @@
       "ROI %": 7.0,
       "Utile medio / giocata €": 1.4,
       "Rendimento medio su puntata %": 7.0,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 5.98,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 5.95,
       "Profitto / 100€": 7.0,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -635,8 +635,8 @@
       "ROI %": 7.0,
       "Utile medio / giocata €": 1.4,
       "Rendimento medio su puntata %": 7.0,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 5.98,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 5.95,
       "Profitto / 100€": 7.0,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -664,8 +664,8 @@
       "ROI %": 9.44,
       "Utile medio / giocata €": 1.89,
       "Rendimento medio su puntata %": 9.44,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 8.42,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 8.38,
       "Profitto / 100€": 9.44,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -676,7 +676,7 @@
       "Partite verifica": 62,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 15.6
+      "Punteggio": 15.59
     },
     {
       "ID": "S14974",
@@ -693,8 +693,8 @@
       "ROI %": 6.94,
       "Utile medio / giocata €": 1.39,
       "Rendimento medio su puntata %": 6.94,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 5.92,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 5.88,
       "Profitto / 100€": 6.94,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -722,8 +722,8 @@
       "ROI %": 6.86,
       "Utile medio / giocata €": 1.37,
       "Rendimento medio su puntata %": 6.86,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 5.84,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 5.81,
       "Profitto / 100€": 6.86,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -734,7 +734,7 @@
       "Partite verifica": 131,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 15.31
+      "Punteggio": 15.3
     },
     {
       "ID": "S07315",
@@ -751,8 +751,8 @@
       "ROI %": 12.56,
       "Utile medio / giocata €": 2.51,
       "Rendimento medio su puntata %": 12.56,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 11.54,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 11.5,
       "Profitto / 100€": 12.56,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -763,7 +763,7 @@
       "Partite verifica": 47,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 15.3
+      "Punteggio": 15.29
     },
     {
       "ID": "S11952",
@@ -780,8 +780,8 @@
       "ROI %": 6.81,
       "Utile medio / giocata €": 1.36,
       "Rendimento medio su puntata %": 6.81,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 5.79,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 5.75,
       "Profitto / 100€": 6.81,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -792,7 +792,7 @@
       "Partite verifica": 131,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 15.22
+      "Punteggio": 15.21
     },
     {
       "ID": "S15123",
@@ -809,8 +809,8 @@
       "ROI %": 10.38,
       "Utile medio / giocata €": 2.08,
       "Rendimento medio su puntata %": 10.38,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 9.36,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 9.32,
       "Profitto / 100€": 10.38,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -821,7 +821,7 @@
       "Partite verifica": 62,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 15.15
+      "Punteggio": 15.14
     },
     {
       "ID": "S15011",
@@ -838,8 +838,8 @@
       "ROI %": 12.22,
       "Utile medio / giocata €": 2.44,
       "Rendimento medio su puntata %": 12.22,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 11.19,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 11.16,
       "Profitto / 100€": 12.22,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -850,7 +850,7 @@
       "Partite verifica": 48,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 15.09
+      "Punteggio": 15.08
     },
     {
       "ID": "S15012",
@@ -867,8 +867,8 @@
       "ROI %": 12.22,
       "Utile medio / giocata €": 2.44,
       "Rendimento medio su puntata %": 12.22,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 11.19,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 11.16,
       "Profitto / 100€": 12.22,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -879,7 +879,7 @@
       "Partite verifica": 48,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 15.09
+      "Punteggio": 15.08
     },
     {
       "ID": "S07291",
@@ -896,8 +896,8 @@
       "ROI %": 6.38,
       "Utile medio / giocata €": 1.28,
       "Rendimento medio su puntata %": 6.38,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 5.36,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 5.32,
       "Profitto / 100€": 6.38,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -908,7 +908,7 @@
       "Partite verifica": 142,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 15.08
+      "Punteggio": 15.07
     },
     {
       "ID": "S07378",
@@ -925,8 +925,8 @@
       "ROI %": 15.53,
       "Utile medio / giocata €": 3.11,
       "Rendimento medio su puntata %": 15.53,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 14.51,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 14.47,
       "Profitto / 100€": 15.53,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -937,7 +937,7 @@
       "Partite verifica": 27,
       "Validata": "✅",
       "Affidabilità campione %": 87.0,
-      "Punteggio": 15.01
+      "Punteggio": 15.0
     },
     {
       "ID": "S00284",
@@ -954,8 +954,8 @@
       "ROI %": 11.58,
       "Utile medio / giocata €": 2.32,
       "Rendimento medio su puntata %": 11.58,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 10.56,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 10.53,
       "Profitto / 100€": 11.58,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -983,8 +983,8 @@
       "ROI %": 11.58,
       "Utile medio / giocata €": 2.32,
       "Rendimento medio su puntata %": 11.58,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 10.56,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 10.53,
       "Profitto / 100€": 11.58,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1012,8 +1012,8 @@
       "ROI %": 11.58,
       "Utile medio / giocata €": 2.32,
       "Rendimento medio su puntata %": 11.58,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 10.56,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 10.53,
       "Profitto / 100€": 11.58,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1041,8 +1041,8 @@
       "ROI %": 11.58,
       "Utile medio / giocata €": 2.32,
       "Rendimento medio su puntata %": 11.58,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 10.56,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 10.53,
       "Profitto / 100€": 11.58,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1070,8 +1070,8 @@
       "ROI %": 11.58,
       "Utile medio / giocata €": 2.32,
       "Rendimento medio su puntata %": 11.58,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 10.56,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 10.53,
       "Profitto / 100€": 11.58,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1099,8 +1099,8 @@
       "ROI %": 6.12,
       "Utile medio / giocata €": 1.22,
       "Rendimento medio su puntata %": 6.12,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 5.1,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 5.06,
       "Profitto / 100€": 6.12,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1111,7 +1111,7 @@
       "Partite verifica": 147,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.89
+      "Punteggio": 14.88
     },
     {
       "ID": "S02301",
@@ -1128,8 +1128,8 @@
       "ROI %": 10.4,
       "Utile medio / giocata €": 2.08,
       "Rendimento medio su puntata %": 10.4,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 9.38,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 9.34,
       "Profitto / 100€": 10.4,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -1140,7 +1140,7 @@
       "Partite verifica": 42,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.86
+      "Punteggio": 14.85
     },
     {
       "ID": "S10881",
@@ -1157,8 +1157,8 @@
       "ROI %": 10.86,
       "Utile medio / giocata €": 2.17,
       "Rendimento medio su puntata %": 10.86,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 9.84,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 9.8,
       "Profitto / 100€": 10.86,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -1169,7 +1169,7 @@
       "Partite verifica": 39,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.86
+      "Punteggio": 14.85
     },
     {
       "ID": "S15004",
@@ -1186,8 +1186,8 @@
       "ROI %": 6.8,
       "Utile medio / giocata €": 1.36,
       "Rendimento medio su puntata %": 6.8,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 5.78,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 5.74,
       "Profitto / 100€": 6.8,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1215,8 +1215,8 @@
       "ROI %": 10.04,
       "Utile medio / giocata €": 2.01,
       "Rendimento medio su puntata %": 10.04,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 9.02,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 8.99,
       "Profitto / 100€": 10.04,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -1227,7 +1227,7 @@
       "Partite verifica": 41,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.84
+      "Punteggio": 14.83
     },
     {
       "ID": "S04406",
@@ -1244,8 +1244,8 @@
       "ROI %": 11.38,
       "Utile medio / giocata €": 2.28,
       "Rendimento medio su puntata %": 11.38,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 10.36,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 10.33,
       "Profitto / 100€": 11.38,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1256,7 +1256,7 @@
       "Partite verifica": 51,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.78
+      "Punteggio": 14.77
     },
     {
       "ID": "S06474",
@@ -1273,8 +1273,8 @@
       "ROI %": 11.38,
       "Utile medio / giocata €": 2.28,
       "Rendimento medio su puntata %": 11.38,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 10.36,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 10.33,
       "Profitto / 100€": 11.38,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1285,7 +1285,7 @@
       "Partite verifica": 51,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.78
+      "Punteggio": 14.77
     },
     {
       "ID": "S04318",
@@ -1302,8 +1302,8 @@
       "ROI %": 9.76,
       "Utile medio / giocata €": 1.95,
       "Rendimento medio su puntata %": 9.76,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 8.74,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 8.71,
       "Profitto / 100€": 9.76,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1314,7 +1314,7 @@
       "Partite verifica": 67,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.77
+      "Punteggio": 14.76
     },
     {
       "ID": "S06386",
@@ -1331,8 +1331,8 @@
       "ROI %": 9.76,
       "Utile medio / giocata €": 1.95,
       "Rendimento medio su puntata %": 9.76,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 8.74,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 8.71,
       "Profitto / 100€": 9.76,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1343,7 +1343,7 @@
       "Partite verifica": 67,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.77
+      "Punteggio": 14.76
     },
     {
       "ID": "S04230",
@@ -1360,8 +1360,8 @@
       "ROI %": 11.47,
       "Utile medio / giocata €": 2.29,
       "Rendimento medio su puntata %": 11.47,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 10.45,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 10.42,
       "Profitto / 100€": 11.47,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1389,8 +1389,8 @@
       "ROI %": 11.47,
       "Utile medio / giocata €": 2.29,
       "Rendimento medio su puntata %": 11.47,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 10.45,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 10.42,
       "Profitto / 100€": 11.47,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1418,8 +1418,8 @@
       "ROI %": 6.12,
       "Utile medio / giocata €": 1.22,
       "Rendimento medio su puntata %": 6.12,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 5.1,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 5.06,
       "Profitto / 100€": 6.12,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1430,7 +1430,7 @@
       "Partite verifica": 143,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.73
+      "Punteggio": 14.72
     },
     {
       "ID": "S07209",
@@ -1447,8 +1447,8 @@
       "ROI %": 6.12,
       "Utile medio / giocata €": 1.22,
       "Rendimento medio su puntata %": 6.12,
-      "ROI base %": 1.02,
-      "Δ ROI vs base": 5.1,
+      "ROI base %": 1.06,
+      "Δ ROI vs base": 5.06,
       "Profitto / 100€": 6.12,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1459,7 +1459,7 @@
       "Partite verifica": 143,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.73
+      "Punteggio": 14.72
     }
   ],
   "selections": {
