@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T21:14:44.172188+00:00",
-  "engine_signature": "ae83938a5efc8b10f740106080da5b18c87329a167b2437e327b3a78f1241c62",
-  "closed_matches": 1512,
-  "snapshot_count": 194,
+  "generated_at": "2026-12-04T06:23:26.377026+00:00",
+  "engine_signature": "2877969afad051699328435fbbde633dd09762b809ce614e46a0fd7212fcdf46",
+  "closed_matches": 1515,
+  "snapshot_count": 195,
   "history_result": {
     "ok": true,
     "saved": true,
@@ -12,7 +12,7 @@
   "operational_label": "✅ DA SEGUIRE",
   "ranking": [
     {
-      "ID": "S07381",
+      "ID": "S07384",
       "Strategia": "MTR=VE + C.FB.=GI + Quota 1.40-1.49",
       "Partite": 112,
       "Max partite in un giorno": 6,
@@ -26,8 +26,8 @@
       "ROI %": 19.26,
       "Utile medio / giocata €": 3.85,
       "Rendimento medio su puntata %": 19.26,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 18.09,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 18.13,
       "Profitto / 100€": 19.26,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -41,7 +41,7 @@
       "Punteggio": 19.15
     },
     {
-      "ID": "S15243",
+      "ID": "S15264",
       "Strategia": "C.FB.=GI + QI/QA=VE + Quota 1.40-1.49",
       "Partite": 105,
       "Max partite in un giorno": 7,
@@ -55,8 +55,8 @@
       "ROI %": 18.94,
       "Utile medio / giocata €": 3.79,
       "Rendimento medio su puntata %": 18.94,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 17.77,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 17.81,
       "Profitto / 100€": 18.94,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -67,10 +67,10 @@
       "Partite verifica": 32,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 18.62
+      "Punteggio": 18.63
     },
     {
-      "ID": "S13240",
+      "ID": "S13255",
       "Strategia": "C.AFF.=VE + C.FB.=GI + Quota 1.40-1.49",
       "Partite": 113,
       "Max partite in un giorno": 7,
@@ -84,8 +84,8 @@
       "ROI %": 18.27,
       "Utile medio / giocata €": 3.65,
       "Rendimento medio su puntata %": 18.27,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 17.1,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 17.14,
       "Profitto / 100€": 18.27,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -96,10 +96,10 @@
       "Partite verifica": 34,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 18.45
+      "Punteggio": 18.46
     },
     {
-      "ID": "S12129",
+      "ID": "S12138",
       "Strategia": "STATUS=VE + C.FB.=GI + Quota 1.40-1.49",
       "Partite": 112,
       "Max partite in un giorno": 7,
@@ -113,8 +113,8 @@
       "ROI %": 17.96,
       "Utile medio / giocata €": 3.59,
       "Rendimento medio su puntata %": 17.96,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 16.79,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 16.83,
       "Profitto / 100€": 17.96,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -125,7 +125,7 @@
       "Partite verifica": 34,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 18.18
+      "Punteggio": 18.19
     },
     {
       "ID": "S01264",
@@ -142,8 +142,8 @@
       "ROI %": 17.66,
       "Utile medio / giocata €": 3.53,
       "Rendimento medio su puntata %": 17.66,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 16.49,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 16.53,
       "Profitto / 100€": 17.66,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -154,10 +154,10 @@
       "Partite verifica": 35,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 18.12
+      "Punteggio": 18.13
     },
     {
-      "ID": "S14263",
+      "ID": "S14281",
       "Strategia": "FLBK=VE + C.FB.=GI + Quota 1.40-1.49",
       "Partite": 116,
       "Max partite in un giorno": 7,
@@ -171,8 +171,8 @@
       "ROI %": 17.66,
       "Utile medio / giocata €": 3.53,
       "Rendimento medio su puntata %": 17.66,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 16.49,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 16.53,
       "Profitto / 100€": 17.66,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -183,10 +183,10 @@
       "Partite verifica": 35,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 18.12
+      "Punteggio": 18.13
     },
     {
-      "ID": "S15214",
+      "ID": "S15235",
       "Strategia": "C.FB.=GI + QRA/QA=VE + Quota 1.40-1.49",
       "Partite": 116,
       "Max partite in un giorno": 7,
@@ -200,8 +200,8 @@
       "ROI %": 17.66,
       "Utile medio / giocata €": 3.53,
       "Rendimento medio su puntata %": 17.66,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 16.49,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 16.53,
       "Profitto / 100€": 17.66,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -212,10 +212,10 @@
       "Partite verifica": 35,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 18.12
+      "Punteggio": 18.13
     },
     {
-      "ID": "S15330",
+      "ID": "S15351",
       "Strategia": "C.FB.=GI + C.AFF. comparazioni ≥501 + Quota 1.40-1.49",
       "Partite": 106,
       "Max partite in un giorno": 7,
@@ -229,8 +229,8 @@
       "ROI %": 16.66,
       "Utile medio / giocata €": 3.33,
       "Rendimento medio su puntata %": 16.66,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 15.49,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 15.53,
       "Profitto / 100€": 16.66,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -244,7 +244,7 @@
       "Punteggio": 17.0
     },
     {
-      "ID": "S03963",
+      "ID": "S03966",
       "Strategia": "ALLB colore=VE + MTR=VE + Quota 1.40-1.49",
       "Partite": 154,
       "Max partite in un giorno": 11,
@@ -258,8 +258,8 @@
       "ROI %": 13.7,
       "Utile medio / giocata €": 2.74,
       "Rendimento medio su puntata %": 13.7,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 12.53,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 12.57,
       "Profitto / 100€": 13.7,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -270,10 +270,10 @@
       "Partite verifica": 47,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 16.31
+      "Punteggio": 16.32
     },
     {
-      "ID": "S06045",
+      "ID": "S06048",
       "Strategia": "ALLB indicatore=VE + MTR=VE + Quota 1.40-1.49",
       "Partite": 154,
       "Max partite in un giorno": 11,
@@ -287,8 +287,8 @@
       "ROI %": 13.7,
       "Utile medio / giocata €": 2.74,
       "Rendimento medio su puntata %": 13.7,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 12.53,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 12.57,
       "Profitto / 100€": 13.7,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -299,10 +299,10 @@
       "Partite verifica": 47,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 16.31
+      "Punteggio": 16.32
     },
     {
-      "ID": "S11027",
+      "ID": "S11034",
       "Strategia": "CAL=VE + C.AFF. comparazioni ≥501 + Quota scesa >=5%",
       "Partite": 143,
       "Max partite in un giorno": 8,
@@ -316,8 +316,8 @@
       "ROI %": 12.0,
       "Utile medio / giocata €": 2.4,
       "Rendimento medio su puntata %": 12.0,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 10.83,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 10.87,
       "Profitto / 100€": 12.0,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -328,10 +328,10 @@
       "Partite verifica": 43,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 16.21
+      "Punteggio": 16.22
     },
     {
-      "ID": "S04026",
+      "ID": "S04029",
       "Strategia": "ALLB colore=VE + SCL=GI + C.FB.=GI",
       "Partite": 99,
       "Max partite in un giorno": 8,
@@ -345,8 +345,8 @@
       "ROI %": 13.1,
       "Utile medio / giocata €": 2.62,
       "Rendimento medio su puntata %": 13.1,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 11.93,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 11.97,
       "Profitto / 100€": 13.1,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -357,10 +357,10 @@
       "Partite verifica": 30,
       "Validata": "✅",
       "Affidabilità campione %": 99.0,
-      "Punteggio": 15.76
+      "Punteggio": 15.77
     },
     {
-      "ID": "S06108",
+      "ID": "S06111",
       "Strategia": "ALLB indicatore=VE + SCL=GI + C.FB.=GI",
       "Partite": 99,
       "Max partite in un giorno": 8,
@@ -374,8 +374,8 @@
       "ROI %": 13.1,
       "Utile medio / giocata €": 2.62,
       "Rendimento medio su puntata %": 13.1,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 11.93,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 11.97,
       "Profitto / 100€": 13.1,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -386,10 +386,10 @@
       "Partite verifica": 30,
       "Validata": "✅",
       "Affidabilità campione %": 99.0,
-      "Punteggio": 15.76
+      "Punteggio": 15.77
     },
     {
-      "ID": "S10340",
+      "ID": "S10347",
       "Strategia": "CAL=VE + C.AFF.=VE + Quota scesa >=5%",
       "Partite": 145,
       "Max partite in un giorno": 8,
@@ -403,8 +403,8 @@
       "ROI %": 11.39,
       "Utile medio / giocata €": 2.28,
       "Rendimento medio su puntata %": 11.39,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 10.22,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 10.26,
       "Profitto / 100€": 11.39,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -418,7 +418,7 @@
       "Punteggio": 15.73
     },
     {
-      "ID": "S07383",
+      "ID": "S07386",
       "Strategia": "MTR=VE + C.FB.=GI + Quota 1.20-1.50",
       "Partite": 442,
       "Max partite in un giorno": 21,
@@ -432,8 +432,8 @@
       "ROI %": 6.97,
       "Utile medio / giocata €": 1.39,
       "Rendimento medio su puntata %": 6.97,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 5.8,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 5.84,
       "Profitto / 100€": 6.97,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -444,10 +444,10 @@
       "Partite verifica": 133,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 15.53
+      "Punteggio": 15.54
     },
     {
-      "ID": "S04361",
+      "ID": "S04364",
       "Strategia": "ALLB colore=VE + C.FB.=GI + Quota 1.40-1.49",
       "Partite": 82,
       "Max partite in un giorno": 5,
@@ -461,8 +461,8 @@
       "ROI %": 20.78,
       "Utile medio / giocata €": 4.16,
       "Rendimento medio su puntata %": 20.78,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 19.61,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 19.65,
       "Profitto / 100€": 20.78,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -476,7 +476,7 @@
       "Punteggio": 15.5
     },
     {
-      "ID": "S06443",
+      "ID": "S06446",
       "Strategia": "ALLB indicatore=VE + C.FB.=GI + Quota 1.40-1.49",
       "Partite": 82,
       "Max partite in un giorno": 5,
@@ -490,8 +490,8 @@
       "ROI %": 20.78,
       "Utile medio / giocata €": 4.16,
       "Rendimento medio su puntata %": 20.78,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 19.61,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 19.65,
       "Profitto / 100€": 20.78,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -505,7 +505,7 @@
       "Punteggio": 15.5
     },
     {
-      "ID": "S15252",
+      "ID": "S15273",
       "Strategia": "C.FB.=GI + QI/QA=VE + Quota 1.40-1.60",
       "Partite": 157,
       "Max partite in un giorno": 9,
@@ -519,8 +519,8 @@
       "ROI %": 12.74,
       "Utile medio / giocata €": 2.55,
       "Rendimento medio su puntata %": 12.74,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 11.57,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 11.61,
       "Profitto / 100€": 12.74,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -531,10 +531,10 @@
       "Partite verifica": 48,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 15.48
+      "Punteggio": 15.49
     },
     {
-      "ID": "S07452",
+      "ID": "S07455",
       "Strategia": "MTR=VE + C.FB.=RO + Quota 1.20-2.00",
       "Partite": 88,
       "Max partite in un giorno": 6,
@@ -548,8 +548,8 @@
       "ROI %": 15.95,
       "Utile medio / giocata €": 3.19,
       "Rendimento medio su puntata %": 15.95,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 14.78,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 14.83,
       "Profitto / 100€": 15.95,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -560,10 +560,10 @@
       "Partite verifica": 27,
       "Validata": "✅",
       "Affidabilità campione %": 88.0,
-      "Punteggio": 15.46
+      "Punteggio": 15.47
     },
     {
-      "ID": "S04363",
+      "ID": "S04366",
       "Strategia": "ALLB colore=VE + C.FB.=GI + Quota 1.20-1.50",
       "Partite": 195,
       "Max partite in un giorno": 14,
@@ -577,8 +577,8 @@
       "ROI %": 10.96,
       "Utile medio / giocata €": 2.19,
       "Rendimento medio su puntata %": 10.96,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 9.79,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 9.83,
       "Profitto / 100€": 10.96,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -592,7 +592,7 @@
       "Punteggio": 15.3
     },
     {
-      "ID": "S06445",
+      "ID": "S06448",
       "Strategia": "ALLB indicatore=VE + C.FB.=GI + Quota 1.20-1.50",
       "Partite": 195,
       "Max partite in un giorno": 14,
@@ -606,8 +606,8 @@
       "ROI %": 10.96,
       "Utile medio / giocata €": 2.19,
       "Rendimento medio su puntata %": 10.96,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 9.79,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 9.83,
       "Profitto / 100€": 10.96,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -621,7 +621,7 @@
       "Punteggio": 15.3
     },
     {
-      "ID": "S11049",
+      "ID": "S11056",
       "Strategia": "CAL=VE + Quota 1.20-1.50 + Quota scesa >=5%",
       "Partite": 132,
       "Max partite in un giorno": 9,
@@ -635,8 +635,8 @@
       "ROI %": 10.88,
       "Utile medio / giocata €": 2.18,
       "Rendimento medio su puntata %": 10.88,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 9.71,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 9.75,
       "Profitto / 100€": 10.88,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -647,7 +647,7 @@
       "Partite verifica": 40,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.98
+      "Punteggio": 14.99
     },
     {
       "ID": "S01267",
@@ -664,8 +664,8 @@
       "ROI %": 6.5,
       "Utile medio / giocata €": 1.3,
       "Rendimento medio su puntata %": 6.5,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 5.33,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 5.37,
       "Profitto / 100€": 6.5,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -679,7 +679,7 @@
       "Punteggio": 14.92
     },
     {
-      "ID": "S14266",
+      "ID": "S14284",
       "Strategia": "FLBK=VE + C.FB.=GI + Quota 1.20-1.50",
       "Partite": 448,
       "Max partite in un giorno": 21,
@@ -693,8 +693,8 @@
       "ROI %": 6.5,
       "Utile medio / giocata €": 1.3,
       "Rendimento medio su puntata %": 6.5,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 5.33,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 5.37,
       "Profitto / 100€": 6.5,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -708,7 +708,7 @@
       "Punteggio": 14.92
     },
     {
-      "ID": "S07451",
+      "ID": "S07454",
       "Strategia": "MTR=VE + C.FB.=RO + Quota 1.20-1.70",
       "Partite": 87,
       "Max partite in un giorno": 6,
@@ -722,8 +722,8 @@
       "ROI %": 15.28,
       "Utile medio / giocata €": 3.06,
       "Rendimento medio su puntata %": 15.28,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 14.11,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 14.15,
       "Profitto / 100€": 15.28,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -734,10 +734,10 @@
       "Partite verifica": 27,
       "Validata": "✅",
       "Affidabilità campione %": 87.0,
-      "Punteggio": 14.83
+      "Punteggio": 14.84
     },
     {
-      "ID": "S15264",
+      "ID": "S15285",
       "Strategia": "C.FB.=GI + QI/QA=VE + Value negativo",
       "Partite": 214,
       "Max partite in un giorno": 9,
@@ -751,8 +751,8 @@
       "ROI %": 8.55,
       "Utile medio / giocata €": 1.71,
       "Rendimento medio su puntata %": 8.55,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 7.38,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 7.42,
       "Profitto / 100€": 8.55,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -763,10 +763,10 @@
       "Partite verifica": 65,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.81
+      "Punteggio": 14.82
     },
     {
-      "ID": "S15216",
+      "ID": "S15237",
       "Strategia": "C.FB.=GI + QRA/QA=VE + Quota 1.20-1.50",
       "Partite": 447,
       "Max partite in un giorno": 21,
@@ -780,8 +780,8 @@
       "ROI %": 6.43,
       "Utile medio / giocata €": 1.29,
       "Rendimento medio su puntata %": 6.43,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 5.26,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 5.3,
       "Profitto / 100€": 6.43,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -792,10 +792,10 @@
       "Partite verifica": 135,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.8
+      "Punteggio": 14.81
     },
     {
-      "ID": "S07365",
+      "ID": "S07368",
       "Strategia": "MTR=VE + C.FB.=GI + QRA/QA=VE",
       "Partite": 479,
       "Max partite in un giorno": 21,
@@ -809,8 +809,8 @@
       "ROI %": 6.03,
       "Utile medio / giocata €": 1.21,
       "Rendimento medio su puntata %": 6.03,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 4.86,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 4.9,
       "Profitto / 100€": 6.03,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -821,10 +821,10 @@
       "Partite verifica": 144,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.62
+      "Punteggio": 14.63
     },
     {
-      "ID": "S13243",
+      "ID": "S13258",
       "Strategia": "C.AFF.=VE + C.FB.=GI + Quota 1.20-1.50",
       "Partite": 442,
       "Max partite in un giorno": 21,
@@ -838,8 +838,8 @@
       "ROI %": 6.35,
       "Utile medio / giocata €": 1.27,
       "Rendimento medio su puntata %": 6.35,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 5.18,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 5.22,
       "Profitto / 100€": 6.35,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -850,10 +850,10 @@
       "Partite verifica": 133,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.62
+      "Punteggio": 14.63
     },
     {
-      "ID": "S07389",
+      "ID": "S07392",
       "Strategia": "MTR=VE + C.FB.=GI + Quota 1.40-1.60",
       "Partite": 158,
       "Max partite in un giorno": 8,
@@ -867,8 +867,8 @@
       "ROI %": 11.63,
       "Utile medio / giocata €": 2.33,
       "Rendimento medio su puntata %": 11.63,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 10.46,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 10.5,
       "Profitto / 100€": 11.63,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -879,10 +879,10 @@
       "Partite verifica": 48,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.6
+      "Punteggio": 14.61
     },
     {
-      "ID": "S13323",
+      "ID": "S13338",
       "Strategia": "C.AFF.=VE + C.FB.=RO + Quota 1.20-2.00",
       "Partite": 90,
       "Max partite in un giorno": 6,
@@ -896,8 +896,8 @@
       "ROI %": 14.1,
       "Utile medio / giocata €": 2.82,
       "Rendimento medio su puntata %": 14.1,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 12.93,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 12.97,
       "Profitto / 100€": 14.1,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -908,10 +908,10 @@
       "Partite verifica": 27,
       "Validata": "✅",
       "Affidabilità campione %": 90.0,
-      "Punteggio": 14.58
+      "Punteggio": 14.59
     },
     {
-      "ID": "S02333",
+      "ID": "S02336",
       "Strategia": "ALLB colore=VI + SCL=VE + C.AFF.=VE",
       "Partite": 143,
       "Max partite in un giorno": 5,
@@ -925,8 +925,8 @@
       "ROI %": 10.02,
       "Utile medio / giocata €": 2.0,
       "Rendimento medio su puntata %": 10.02,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 8.85,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 8.89,
       "Profitto / 100€": 10.02,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -940,7 +940,7 @@
       "Punteggio": 14.57
     },
     {
-      "ID": "S12132",
+      "ID": "S12141",
       "Strategia": "STATUS=VE + C.FB.=GI + Quota 1.20-1.50",
       "Partite": 441,
       "Max partite in un giorno": 20,
@@ -954,8 +954,8 @@
       "ROI %": 6.3,
       "Utile medio / giocata €": 1.26,
       "Rendimento medio su puntata %": 6.3,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 5.13,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 5.17,
       "Profitto / 100€": 6.3,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -966,10 +966,10 @@
       "Partite verifica": 133,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.52
+      "Punteggio": 14.53
     },
     {
-      "ID": "S15353",
+      "ID": "S15374",
       "Strategia": "C.FB.=GI + Quota 1.20-1.39 + Value negativo",
       "Partite": 139,
       "Max partite in un giorno": 8,
@@ -983,8 +983,8 @@
       "ROI %": 9.58,
       "Utile medio / giocata €": 1.92,
       "Rendimento medio su puntata %": 9.58,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 8.41,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 8.45,
       "Profitto / 100€": 9.58,
       "Max perdite consecutive": 2,
       "Blocchi positivi": "3/3",
@@ -995,7 +995,7 @@
       "Partite verifica": 42,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.46
+      "Punteggio": 14.47
     },
     {
       "ID": "S01248",
@@ -1012,8 +1012,8 @@
       "ROI %": 5.79,
       "Utile medio / giocata €": 1.16,
       "Rendimento medio su puntata %": 5.79,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 4.62,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 4.66,
       "Profitto / 100€": 5.79,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1024,10 +1024,10 @@
       "Partite verifica": 149,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.44
+      "Punteggio": 14.45
     },
     {
-      "ID": "S04356",
+      "ID": "S04359",
       "Strategia": "ALLB colore=VE + C.FB.=GI + QRA/QA=VE",
       "Partite": 227,
       "Max partite in un giorno": 14,
@@ -1041,8 +1041,8 @@
       "ROI %": 9.33,
       "Utile medio / giocata €": 1.87,
       "Rendimento medio su puntata %": 9.33,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 8.16,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 8.2,
       "Profitto / 100€": 9.33,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1053,10 +1053,10 @@
       "Partite verifica": 69,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.43
+      "Punteggio": 14.44
     },
     {
-      "ID": "S06438",
+      "ID": "S06441",
       "Strategia": "ALLB indicatore=VE + C.FB.=GI + QRA/QA=VE",
       "Partite": 227,
       "Max partite in un giorno": 14,
@@ -1070,8 +1070,8 @@
       "ROI %": 9.33,
       "Utile medio / giocata €": 1.87,
       "Rendimento medio su puntata %": 9.33,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 8.16,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 8.2,
       "Profitto / 100€": 9.33,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1082,7 +1082,7 @@
       "Partite verifica": 69,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.43
+      "Punteggio": 14.44
     },
     {
       "ID": "S00285",
@@ -1099,8 +1099,8 @@
       "ROI %": 10.93,
       "Utile medio / giocata €": 2.19,
       "Rendimento medio su puntata %": 10.93,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 9.76,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 9.8,
       "Profitto / 100€": 10.93,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1128,8 +1128,8 @@
       "ROI %": 10.93,
       "Utile medio / giocata €": 2.19,
       "Rendimento medio su puntata %": 10.93,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 9.76,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 9.8,
       "Profitto / 100€": 10.93,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1143,7 +1143,7 @@
       "Punteggio": 14.41
     },
     {
-      "ID": "S03911",
+      "ID": "S03914",
       "Strategia": "ALLB colore=VE + ALLB indicatore=VE + Quota 1.40-1.49",
       "Partite": 171,
       "Max partite in un giorno": 11,
@@ -1157,8 +1157,8 @@
       "ROI %": 10.93,
       "Utile medio / giocata €": 2.19,
       "Rendimento medio su puntata %": 10.93,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 9.76,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 9.8,
       "Profitto / 100€": 10.93,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1172,7 +1172,7 @@
       "Punteggio": 14.41
     },
     {
-      "ID": "S04334",
+      "ID": "S04337",
       "Strategia": "ALLB colore=VE + FLBK=VE + Quota 1.40-1.49",
       "Partite": 171,
       "Max partite in un giorno": 11,
@@ -1186,8 +1186,8 @@
       "ROI %": 10.93,
       "Utile medio / giocata €": 2.19,
       "Rendimento medio su puntata %": 10.93,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 9.76,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 9.8,
       "Profitto / 100€": 10.93,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1201,7 +1201,7 @@
       "Punteggio": 14.41
     },
     {
-      "ID": "S06416",
+      "ID": "S06419",
       "Strategia": "ALLB indicatore=VE + FLBK=VE + Quota 1.40-1.49",
       "Partite": 171,
       "Max partite in un giorno": 11,
@@ -1215,8 +1215,8 @@
       "ROI %": 10.93,
       "Utile medio / giocata €": 2.19,
       "Rendimento medio su puntata %": 10.93,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 9.76,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 9.8,
       "Profitto / 100€": 10.93,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1230,7 +1230,7 @@
       "Punteggio": 14.41
     },
     {
-      "ID": "S15253",
+      "ID": "S15274",
       "Strategia": "C.FB.=GI + QI/QA=VE + Quota 1.40-1.80",
       "Partite": 162,
       "Max partite in un giorno": 10,
@@ -1244,8 +1244,8 @@
       "ROI %": 11.31,
       "Utile medio / giocata €": 2.26,
       "Rendimento medio su puntata %": 11.31,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 10.14,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 10.19,
       "Profitto / 100€": 11.31,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1256,10 +1256,10 @@
       "Partite verifica": 49,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.4
+      "Punteggio": 14.41
     },
     {
-      "ID": "S15254",
+      "ID": "S15275",
       "Strategia": "C.FB.=GI + QI/QA=VE + Quota 1.40-2.00",
       "Partite": 162,
       "Max partite in un giorno": 10,
@@ -1273,8 +1273,8 @@
       "ROI %": 11.31,
       "Utile medio / giocata €": 2.26,
       "Rendimento medio su puntata %": 11.31,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 10.14,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 10.19,
       "Profitto / 100€": 11.31,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1285,10 +1285,10 @@
       "Partite verifica": 49,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.4
+      "Punteggio": 14.41
     },
     {
-      "ID": "S04055",
+      "ID": "S04058",
       "Strategia": "ALLB colore=VE + SCL=GI + Value negativo",
       "Partite": 95,
       "Max partite in un giorno": 4,
@@ -1302,8 +1302,8 @@
       "ROI %": 14.29,
       "Utile medio / giocata €": 2.86,
       "Rendimento medio su puntata %": 14.29,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 13.12,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 13.17,
       "Profitto / 100€": 14.29,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1314,10 +1314,10 @@
       "Partite verifica": 29,
       "Validata": "✅",
       "Affidabilità campione %": 95.0,
-      "Punteggio": 14.37
+      "Punteggio": 14.38
     },
     {
-      "ID": "S06137",
+      "ID": "S06140",
       "Strategia": "ALLB indicatore=VE + SCL=GI + Value negativo",
       "Partite": 95,
       "Max partite in un giorno": 4,
@@ -1331,8 +1331,8 @@
       "ROI %": 14.29,
       "Utile medio / giocata €": 2.86,
       "Rendimento medio su puntata %": 14.29,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 13.12,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 13.17,
       "Profitto / 100€": 14.29,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1343,10 +1343,10 @@
       "Partite verifica": 29,
       "Validata": "✅",
       "Affidabilità campione %": 95.0,
-      "Punteggio": 14.37
+      "Punteggio": 14.38
     },
     {
-      "ID": "S04357",
+      "ID": "S04360",
       "Strategia": "ALLB colore=VE + C.FB.=GI + QI/QA=VE",
       "Partite": 215,
       "Max partite in un giorno": 14,
@@ -1360,8 +1360,8 @@
       "ROI %": 9.44,
       "Utile medio / giocata €": 1.89,
       "Rendimento medio su puntata %": 9.44,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 8.27,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 8.31,
       "Profitto / 100€": 9.44,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1375,7 +1375,7 @@
       "Punteggio": 14.31
     },
     {
-      "ID": "S06439",
+      "ID": "S06442",
       "Strategia": "ALLB indicatore=VE + C.FB.=GI + QI/QA=VE",
       "Partite": 215,
       "Max partite in un giorno": 14,
@@ -1389,8 +1389,8 @@
       "ROI %": 9.44,
       "Utile medio / giocata €": 1.89,
       "Rendimento medio su puntata %": 9.44,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 8.27,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 8.31,
       "Profitto / 100€": 9.44,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1418,8 +1418,8 @@
       "ROI %": 5.78,
       "Utile medio / giocata €": 1.16,
       "Rendimento medio su puntata %": 5.78,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 4.61,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 4.65,
       "Profitto / 100€": 5.78,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1430,10 +1430,10 @@
       "Partite verifica": 145,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.28
+      "Punteggio": 14.29
     },
     {
-      "ID": "S07280",
+      "ID": "S07283",
       "Strategia": "MTR=VE + FLBK=VE + C.FB.=GI",
       "Partite": 483,
       "Max partite in un giorno": 21,
@@ -1447,8 +1447,8 @@
       "ROI %": 5.78,
       "Utile medio / giocata €": 1.16,
       "Rendimento medio su puntata %": 5.78,
-      "ROI base %": 1.17,
-      "Δ ROI vs base": 4.61,
+      "ROI base %": 1.13,
+      "Δ ROI vs base": 4.65,
       "Profitto / 100€": 5.78,
       "Max perdite consecutive": 3,
       "Blocchi positivi": "3/3",
@@ -1459,7 +1459,7 @@
       "Partite verifica": 145,
       "Validata": "✅",
       "Affidabilità campione %": 100.0,
-      "Punteggio": 14.28
+      "Punteggio": 14.29
     }
   ],
   "selections": {
@@ -3360,7 +3360,7 @@
       1523,
       1524
     ],
-    "S02333": [
+    "S02336": [
       2,
       5,
       8,
@@ -3505,7 +3505,7 @@
       1522,
       1524
     ],
-    "S03911": [
+    "S03914": [
       4,
       15,
       23,
@@ -3678,7 +3678,7 @@
       1495,
       1507
     ],
-    "S03963": [
+    "S03966": [
       4,
       30,
       35,
@@ -3834,7 +3834,7 @@
       1495,
       1507
     ],
-    "S04026": [
+    "S04029": [
       128,
       248,
       280,
@@ -3935,7 +3935,7 @@
       1515,
       1523
     ],
-    "S04055": [
+    "S04058": [
       29,
       53,
       92,
@@ -4032,7 +4032,7 @@
       1519,
       1523
     ],
-    "S04334": [
+    "S04337": [
       4,
       15,
       23,
@@ -4205,7 +4205,7 @@
       1495,
       1507
     ],
-    "S04356": [
+    "S04359": [
       4,
       18,
       30,
@@ -4434,7 +4434,7 @@
       1515,
       1523
     ],
-    "S04357": [
+    "S04360": [
       18,
       30,
       32,
@@ -4651,7 +4651,7 @@
       1515,
       1523
     ],
-    "S04361": [
+    "S04364": [
       4,
       30,
       35,
@@ -4735,7 +4735,7 @@
       1494,
       1507
     ],
-    "S04363": [
+    "S04366": [
       4,
       18,
       30,
@@ -4932,7 +4932,7 @@
       1515,
       1523
     ],
-    "S06045": [
+    "S06048": [
       4,
       30,
       35,
@@ -5088,7 +5088,7 @@
       1495,
       1507
     ],
-    "S06108": [
+    "S06111": [
       128,
       248,
       280,
@@ -5189,7 +5189,7 @@
       1515,
       1523
     ],
-    "S06137": [
+    "S06140": [
       29,
       53,
       92,
@@ -5286,7 +5286,7 @@
       1519,
       1523
     ],
-    "S06416": [
+    "S06419": [
       4,
       15,
       23,
@@ -5459,7 +5459,7 @@
       1495,
       1507
     ],
-    "S06438": [
+    "S06441": [
       4,
       18,
       30,
@@ -5688,7 +5688,7 @@
       1515,
       1523
     ],
-    "S06439": [
+    "S06442": [
       18,
       30,
       32,
@@ -5905,7 +5905,7 @@
       1515,
       1523
     ],
-    "S06443": [
+    "S06446": [
       4,
       30,
       35,
@@ -5989,7 +5989,7 @@
       1494,
       1507
     ],
-    "S06445": [
+    "S06448": [
       4,
       18,
       30,
@@ -6186,7 +6186,7 @@
       1515,
       1523
     ],
-    "S07280": [
+    "S07283": [
       0,
       4,
       5,
@@ -6671,7 +6671,7 @@
       1523,
       1524
     ],
-    "S07365": [
+    "S07368": [
       0,
       4,
       5,
@@ -7152,7 +7152,7 @@
       1523,
       1524
     ],
-    "S07381": [
+    "S07384": [
       4,
       30,
       35,
@@ -7266,7 +7266,7 @@
       1494,
       1507
     ],
-    "S07383": [
+    "S07386": [
       0,
       4,
       5,
@@ -7710,7 +7710,7 @@
       1523,
       1524
     ],
-    "S07389": [
+    "S07392": [
       4,
       30,
       35,
@@ -7870,7 +7870,7 @@
       1514,
       1515
     ],
-    "S07451": [
+    "S07454": [
       29,
       53,
       58,
@@ -7959,7 +7959,7 @@
       1491,
       1521
     ],
-    "S07452": [
+    "S07455": [
       29,
       53,
       58,
@@ -8049,7 +8049,7 @@
       1491,
       1521
     ],
-    "S10340": [
+    "S10347": [
       52,
       86,
       96,
@@ -8196,7 +8196,7 @@
       1518,
       1524
     ],
-    "S11027": [
+    "S11034": [
       96,
       103,
       110,
@@ -8341,7 +8341,7 @@
       1518,
       1524
     ],
-    "S11049": [
+    "S11056": [
       23,
       52,
       86,
@@ -8475,7 +8475,7 @@
       1518,
       1524
     ],
-    "S12129": [
+    "S12138": [
       4,
       30,
       35,
@@ -8589,7 +8589,7 @@
       1494,
       1507
     ],
-    "S12132": [
+    "S12141": [
       0,
       4,
       5,
@@ -9032,7 +9032,7 @@
       1523,
       1524
     ],
-    "S13240": [
+    "S13255": [
       4,
       30,
       35,
@@ -9147,7 +9147,7 @@
       1494,
       1507
     ],
-    "S13243": [
+    "S13258": [
       0,
       4,
       5,
@@ -9591,7 +9591,7 @@
       1523,
       1524
     ],
-    "S13323": [
+    "S13338": [
       29,
       53,
       58,
@@ -9683,7 +9683,7 @@
       1491,
       1521
     ],
-    "S14263": [
+    "S14281": [
       4,
       30,
       35,
@@ -9801,7 +9801,7 @@
       1494,
       1507
     ],
-    "S14266": [
+    "S14284": [
       0,
       4,
       5,
@@ -10251,7 +10251,7 @@
       1523,
       1524
     ],
-    "S15214": [
+    "S15235": [
       4,
       30,
       35,
@@ -10369,7 +10369,7 @@
       1494,
       1507
     ],
-    "S15216": [
+    "S15237": [
       0,
       4,
       5,
@@ -10818,7 +10818,7 @@
       1523,
       1524
     ],
-    "S15243": [
+    "S15264": [
       30,
       41,
       43,
@@ -10925,7 +10925,7 @@
       1494,
       1507
     ],
-    "S15252": [
+    "S15273": [
       30,
       38,
       41,
@@ -11084,171 +11084,7 @@
       1514,
       1515
     ],
-    "S15253": [
-      30,
-      38,
-      41,
-      43,
-      48,
-      63,
-      100,
-      108,
-      118,
-      130,
-      135,
-      137,
-      146,
-      166,
-      175,
-      183,
-      186,
-      206,
-      220,
-      247,
-      252,
-      268,
-      274,
-      279,
-      292,
-      298,
-      315,
-      325,
-      348,
-      360,
-      366,
-      383,
-      398,
-      442,
-      453,
-      458,
-      460,
-      461,
-      466,
-      470,
-      476,
-      486,
-      501,
-      514,
-      516,
-      518,
-      528,
-      529,
-      531,
-      535,
-      552,
-      556,
-      564,
-      565,
-      591,
-      598,
-      605,
-      608,
-      611,
-      614,
-      617,
-      636,
-      658,
-      659,
-      667,
-      669,
-      677,
-      703,
-      712,
-      717,
-      718,
-      721,
-      723,
-      725,
-      729,
-      730,
-      732,
-      743,
-      757,
-      789,
-      791,
-      805,
-      813,
-      816,
-      819,
-      851,
-      863,
-      873,
-      875,
-      879,
-      884,
-      930,
-      933,
-      939,
-      963,
-      977,
-      996,
-      998,
-      1012,
-      1013,
-      1017,
-      1025,
-      1042,
-      1045,
-      1046,
-      1049,
-      1069,
-      1074,
-      1075,
-      1085,
-      1087,
-      1088,
-      1098,
-      1105,
-      1110,
-      1120,
-      1134,
-      1158,
-      1167,
-      1171,
-      1188,
-      1191,
-      1192,
-      1194,
-      1195,
-      1196,
-      1224,
-      1226,
-      1228,
-      1243,
-      1271,
-      1275,
-      1276,
-      1281,
-      1286,
-      1289,
-      1290,
-      1291,
-      1292,
-      1296,
-      1312,
-      1316,
-      1321,
-      1325,
-      1330,
-      1344,
-      1396,
-      1398,
-      1404,
-      1432,
-      1433,
-      1434,
-      1438,
-      1445,
-      1455,
-      1461,
-      1463,
-      1494,
-      1507,
-      1509,
-      1514,
-      1515
-    ],
-    "S15254": [
+    "S15274": [
       30,
       38,
       41,
@@ -11412,7 +11248,171 @@
       1514,
       1515
     ],
-    "S15264": [
+    "S15275": [
+      30,
+      38,
+      41,
+      43,
+      48,
+      63,
+      100,
+      108,
+      118,
+      130,
+      135,
+      137,
+      146,
+      166,
+      175,
+      183,
+      186,
+      206,
+      220,
+      247,
+      252,
+      268,
+      274,
+      279,
+      292,
+      298,
+      315,
+      325,
+      348,
+      360,
+      366,
+      383,
+      398,
+      442,
+      453,
+      458,
+      460,
+      461,
+      466,
+      470,
+      476,
+      486,
+      501,
+      514,
+      516,
+      518,
+      528,
+      529,
+      531,
+      535,
+      552,
+      556,
+      564,
+      565,
+      591,
+      598,
+      605,
+      608,
+      611,
+      614,
+      617,
+      636,
+      658,
+      659,
+      667,
+      669,
+      677,
+      703,
+      712,
+      717,
+      718,
+      721,
+      723,
+      725,
+      729,
+      730,
+      732,
+      743,
+      757,
+      789,
+      791,
+      805,
+      813,
+      816,
+      819,
+      851,
+      863,
+      873,
+      875,
+      879,
+      884,
+      930,
+      933,
+      939,
+      963,
+      977,
+      996,
+      998,
+      1012,
+      1013,
+      1017,
+      1025,
+      1042,
+      1045,
+      1046,
+      1049,
+      1069,
+      1074,
+      1075,
+      1085,
+      1087,
+      1088,
+      1098,
+      1105,
+      1110,
+      1120,
+      1134,
+      1158,
+      1167,
+      1171,
+      1188,
+      1191,
+      1192,
+      1194,
+      1195,
+      1196,
+      1224,
+      1226,
+      1228,
+      1243,
+      1271,
+      1275,
+      1276,
+      1281,
+      1286,
+      1289,
+      1290,
+      1291,
+      1292,
+      1296,
+      1312,
+      1316,
+      1321,
+      1325,
+      1330,
+      1344,
+      1396,
+      1398,
+      1404,
+      1432,
+      1433,
+      1434,
+      1438,
+      1445,
+      1455,
+      1461,
+      1463,
+      1494,
+      1507,
+      1509,
+      1514,
+      1515
+    ],
+    "S15285": [
       0,
       6,
       7,
@@ -11628,7 +11628,7 @@
       1523,
       1524
     ],
-    "S15330": [
+    "S15351": [
       108,
       156,
       166,
@@ -11736,7 +11736,7 @@
       1494,
       1507
     ],
-    "S15353": [
+    "S15374": [
       0,
       6,
       7,
