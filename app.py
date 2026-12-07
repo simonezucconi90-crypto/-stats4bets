@@ -17,7 +17,7 @@ import numpy as np
 import requests
 import streamlit as st
 
-st.set_page_config(page_title="Stats4Bets", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Strategy Statistic Bet", page_icon="📊", layout="wide")
 
 METHOD_COLUMNS = {
     "1X2": "flag_1x2",
@@ -4185,7 +4185,7 @@ st.markdown(
             <rect x="14" y="3" width="3" height="14" rx="1"></rect>
           </svg>
         </span>
-        <span>Stats4Bets</span>
+        <span>Strategy Statistic Bet</span>
       </div>
       <span class="s4b-tag">Analisi calcio</span>
     </div>
