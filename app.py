@@ -5320,7 +5320,85 @@ elif page == "🏠 Home":
 
 elif page == "➕ Nuova partita":
     st.subheader("➕ Nuova partita")
-    uploads = st.file_uploader("Carica uno o più screenshot/PDF", type=["png","jpg","jpeg","webp","pdf"], accept_multiple_files=True)
+    with st.expander("Importa PDF Ottimo 1", expanded=True):
+        from pdf_import import match_key, read_match_pdf
+
+        upload_key = st.session_state.get("pdf_upload_key", "pdf_upload_0")
+        previous_key = st.session_state.get("pdf_previous_upload_key")
+        if previous_key:
+            st.session_state.pop(previous_key, None)
+        pdfs = st.file_uploader(
+            "PDF delle partite", type=["pdf"], accept_multiple_files=True, key=upload_key,
+        )
+        if st.button("Leggi PDF", disabled=not pdfs):
+            records, warnings = [], []
+            for pdf in pdfs:
+                try:
+                    parsed, issues = read_match_pdf(pdf.getvalue())
+                    records.extend(parsed)
+                    warnings.extend(f"{pdf.name} · {issue}" for issue in issues)
+                except (ValueError, RuntimeError) as exc:
+                    warnings.append(f"{pdf.name} · {exc}")
+            st.session_state["pdf_import_preview"] = (records, warnings)
+            st.session_state.pop("pdf_import_saved", None)
+            st.session_state["pdf_previous_upload_key"] = upload_key
+            st.session_state["pdf_upload_key"] = f"pdf_upload_{int(upload_key.rsplit('_', 1)[1]) + 1}"
+            st.rerun()
+
+        saved = st.session_state.get("pdf_import_saved", 0)
+        if saved:
+            st.success(f"Partite importate: {saved}.")
+        if "pdf_import_preview" in st.session_state:
+            records, warnings = st.session_state["pdf_import_preview"]
+            for warning in warnings:
+                st.warning(warning)
+            matches = get_matches()
+            seen = {match_key(row) for row in matches.to_dict("records")}
+            pending = []
+            duplicates = 0
+            for record in records:
+                key = match_key(record)
+                if key in seen:
+                    duplicates += 1
+                elif not record["current_odds"]:
+                    st.warning(f"{record['match_name']} · quota attuale 1 da verificare.")
+                else:
+                    pending.append(record)
+                    seen.add(key)
+            st.caption(f"Pronte da importare: {len(pending)} · Duplicati: {duplicates}")
+            if pending:
+                preview = pd.DataFrame(pending)[[
+                    "date", "time", "match_name", "league", "current_odds", "fair_odds",
+                    "c_fb", "allibramento_color",
+                ]]
+                st.dataframe(preview.rename(columns={
+                    "date": "Data", "time": "Ora", "match_name": "Partita",
+                    "league": "Campionato", "current_odds": "Quota attuale 1",
+                    "fair_odds": "Quota reale 1", "c_fb": "CFB",
+                    "allibramento_color": "Allibramento",
+                }), hide_index=True)
+                uncertain = [
+                    record["match_name"] for record in pending
+                    if not all(record[field] for field in ("fair_odds", "c_fb", "allibramento_color"))
+                ]
+                if uncertain:
+                    st.warning("Verifica quota reale, CFB o allibramento per: " + ", ".join(uncertain))
+                if st.button(f"Importa {len(pending)} partite", type="primary"):
+                    ids = pd.to_numeric(matches["id"], errors="coerce").dropna()
+                    next_number = int(ids.max()) + 1 if not ids.empty else 1
+                    imported = 0
+                    try:
+                        for offset, record in enumerate(pending):
+                            save_record({**record, "id": f"{next_number + offset:04d}"})
+                            imported += 1
+                    except Exception as exc:
+                        st.error(f"Importate {imported} partite. Ripeti per completare il lotto: {exc}")
+                    else:
+                        st.session_state["pdf_import_saved"] = imported
+                        del st.session_state["pdf_import_preview"]
+                        st.rerun()
+
+    uploads = st.file_uploader("Carica uno o più screenshot", type=["png","jpg","jpeg","webp"], accept_multiple_files=True)
     if uploads and st.button("🤖 Leggi file"):
         drafts = []
         for file in uploads:
@@ -5348,7 +5426,7 @@ elif page == "➕ Nuova partita":
             st.success(f"Salvata con ID {data['id']}")
             st.rerun()
     elif not uploads:
-        st.info("Carica almeno un file. La lettura automatica richiede OPENAI_API_KEY.")
+        st.info("Carica uno screenshot per l’inserimento singolo.")
 
 elif page == "📋 Database":
     st.subheader("📋 Tutte le partite")
