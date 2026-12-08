@@ -5670,6 +5670,15 @@ elif page == "🧪 Laboratorio Strategie":
             min_prob = p1.number_input("Probabilità 1 minima", value=float(probs.min()) if not probs.empty else 0.0, step=0.5)
             max_prob = p2.number_input("Probabilità 1 massima", value=float(probs.max()) if not probs.empty else 100.0, step=0.5)
 
+            only_negative_value = st.checkbox(
+                "Solo Value negativo",
+                key="lab_only_negative_value",
+                help=(
+                    "Quota attuale inferiore alla quota reale. Se quest’ultima manca, "
+                    "usa l’allibramento inferiore alla sua media."
+                ),
+            )
+
         with tab3:
             leagues = st.multiselect("Campionati", opts("league"))
 
@@ -5690,6 +5699,10 @@ elif page == "🧪 Laboratorio Strategie":
         filtered = apply_strategy_filters(
             closed, filters, min_odds, max_odds, min_prob, max_prob
         )
+
+        if only_negative_value:
+            filtered = add_strategy_derived_columns(filtered)
+            filtered = filtered[filtered["_value_negative"]]
 
         if use_caff_count and not caff_count_values.empty:
             caff_count_numeric = pd.to_numeric(
