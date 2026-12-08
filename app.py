@@ -872,6 +872,7 @@ def strategy_engine_signature(
         str(int(top_n)),
         f"{float(validation_ratio):.6f}",
         str(AUTOMATIC_ODDS_RANGES),
+        "diverse_odds_shortlist_v1",
     ])
 
     return hashlib.sha256(
@@ -1101,6 +1102,17 @@ AUTOMATIC_ODDS_RANGES = tuple(dict.fromkeys([
     *((low / 100, high / 100) for low, high in combinations(ODDS_SEARCH_POINTS, 2)
       if high - low >= 10),
 ]))
+
+
+def strategy_odds_group(strategy):
+    band = re.search(r"(?:^| \+ )Quota (\d+\.\d{2})-(\d+\.\d{2})(?:$| \+ )", strategy)
+    if band is None:
+        return "senza fascia"
+    low, high = (int(value.replace(".", "")) for value in band.groups())
+    width = high - low
+    if width <= 15:
+        return "breve"
+    return "intermedia" if width < 30 else "ampia"
 
 
 def odds_range_analysis(df):
@@ -1456,6 +1468,37 @@ def automatic_strategy_search(
     def ranking_key(row):
         return row["Punteggio"], row["Profitto €"], row["ROI %"], row["Partite"]
 
+    required_matches = elite_required_matches(n_rows)
+    per_group = max(1, math.ceil(top_n / 4))
+    preset_bands = {f"Quota {low:.2f}-{high:.2f}" for low, high in STRATEGY_ODDS_RANGES}
+    shortlist_limit = top_n + 4 * per_group + len(preset_bands)
+
+    def balanced_shortlist(rows):
+        ordered = sorted(rows, key=ranking_key, reverse=True)
+        finalist_ids = {row["ID"] for row in ordered[:top_n]}
+        ready_first = sorted(
+            ordered,
+            key=lambda row: (
+                row["Partite"] >= required_matches
+                and row["Validata"] == "✅"
+                and row["Stabilità %"] >= 66.7
+            ),
+            reverse=True,
+        )
+        group_counts = {}
+        kept_presets = set()
+        for row in ready_first:
+            name = row["Strategia"]
+            group = strategy_odds_group(name)
+            if group_counts.get(group, 0) < per_group:
+                finalist_ids.add(row["ID"])
+                group_counts[group] = group_counts.get(group, 0) + 1
+            for condition in name.split(" + "):
+                if condition in preset_bands and condition not in kept_presets:
+                    finalist_ids.add(row["ID"])
+                    kept_presets.add(condition)
+        return [row for row in ordered if row["ID"] in finalist_ids]
+
     stakes = pd.to_numeric(closed["stake"], errors="coerce").fillna(0).to_numpy()
     profits = pd.to_numeric(closed["profit"], errors="coerce").fillna(0).to_numpy()
     winners = closed["outcome"].eq("V").to_numpy()
@@ -1619,17 +1662,14 @@ def automatic_strategy_search(
         })
 
         selections[strategy_id] = source_indices[positions].tolist()
-        if len(results) >= top_n + 512:
-            results = sorted(results, key=ranking_key, reverse=True)[:top_n]
+        if len(results) >= shortlist_limit + 512:
+            results = balanced_shortlist(results)
             selections = {row["ID"]: selections[row["ID"]] for row in results}
 
     if not results:
         return pd.DataFrame(), {}
 
-    table = pd.DataFrame(results).sort_values(
-        ["Punteggio", "Profitto €", "ROI %", "Partite"],
-        ascending=[False, False, False, False],
-    ).head(top_n).reset_index(drop=True)
+    table = pd.DataFrame(balanced_shortlist(results))
 
     valid_ids = set(table["ID"])
     selections = {
@@ -3622,45 +3662,17 @@ def build_elite_ranking(
         ],
     ).reset_index(drop=True)
 
-    # Manteniamo poche righe utili.
     if len(elite) > ELITE_MAX_ROWS:
-        top = elite.head(
-            ELITE_MAX_ROWS
-        ).copy()
-
-        # Se l'ufficiale non fosse nelle prime 12,
-        # la aggiungiamo comunque.
-        if (
-            official_name
-            and official_name
-            not in top["Strategia"].astype(str).tolist()
-        ):
-            official_rows = elite[
-                elite["Strategia"].astype(str)
-                == official_name
-            ]
-
-            if not official_rows.empty:
-                top = pd.concat(
-                    [
-                        top.head(ELITE_MAX_ROWS - 1),
-                        official_rows.head(1),
-                    ],
-                    ignore_index=True,
-                )
-
-        elite = top.copy()
-
-    elite = elite.sort_values(
-        [
-            "Punteggio Elite",
-            "_is_official",
-        ],
-        ascending=[
-            False,
-            False,
-        ],
-    ).reset_index(drop=True)
+        groups = elite["Strategia"].map(strategy_odds_group)
+        representative_indices = groups[~groups.duplicated()].index
+        selected = (
+            elite.index[:1]
+            .union(elite.index[elite["_is_official"]])
+            .union(representative_indices)
+        )
+        remaining = elite.index.difference(selected, sort=False)
+        slots = max(0, ELITE_MAX_ROWS - len(selected))
+        elite = elite.loc[selected.union(remaining[:slots])].reset_index(drop=True)
 
     elite.insert(
         0,
@@ -6698,7 +6710,7 @@ elif page in {"🧠 Trova metodo migliore", "🔬 Studi strategie"}:
                             definitive
                         )
                         st.dataframe(
-                            definitive_display.head(20),
+                            definitive_display,
                             use_container_width=True,
                             hide_index=True,
                         )
