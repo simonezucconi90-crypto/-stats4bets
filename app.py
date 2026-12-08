@@ -871,7 +871,7 @@ def strategy_engine_signature(
         str(int(max_filters)),
         str(int(top_n)),
         f"{float(validation_ratio):.6f}",
-        str(STRATEGY_ODDS_RANGES),
+        str(AUTOMATIC_ODDS_RANGES),
     ])
 
     return hashlib.sha256(
@@ -1090,6 +1090,19 @@ STRATEGY_ODDS_RANGES = [
 ]
 
 
+# Una griglia più fitta per le quote basse. Gli estremi sono in centesimi.
+ODDS_SEARCH_POINTS = (
+    *range(110, 200, 5),
+    *range(200, 300, 10),
+    *range(300, 501, 25),
+)
+AUTOMATIC_ODDS_RANGES = tuple(dict.fromkeys([
+    *STRATEGY_ODDS_RANGES,
+    *((low / 100, high / 100) for low, high in combinations(ODDS_SEARCH_POINTS, 2)
+      if high - low >= 10),
+]))
+
+
 def odds_range_analysis(df):
     rows = []
     odds = pd.to_numeric(df["current_odds"], errors="coerce")
@@ -1302,7 +1315,6 @@ def automatic_strategy_search(
         "Campionato": "league",
     }
 
-    string_cache = {}
     numeric_cache = {}
 
     for label, column in categorical.items():
@@ -1316,7 +1328,6 @@ def automatic_strategy_search(
             .str.strip()
             .to_numpy()
         )
-        string_cache[column] = arr
 
         for value in pd.unique(arr):
             if value and value.lower() not in {"nan", "none"}:
@@ -1363,7 +1374,7 @@ def automatic_strategy_search(
         }
 
     odds = num_array("current_odds")
-    for low, high in STRATEGY_ODDS_RANGES:
+    for low, high in AUTOMATIC_ODDS_RANGES:
         mask = (odds >= low) & (odds <= high)
         if mask.any():
             dimensions[f"Quota {low:.2f}-{high:.2f}"] = {
@@ -1418,151 +1429,199 @@ def automatic_strategy_search(
             "mask": value_negative,
         }
 
-    items = list(dimensions.items())
+    items = [
+        (label, spec) for label, spec in dimensions.items()
+        if np.count_nonzero(spec["mask"]) >= min_sample
+    ]
+
+    def candidates(size, start=0, labels=(), families=frozenset(), mask=None):
+        if size == 0:
+            yield labels, mask
+            return
+        for index in range(start, len(items)):
+            label, spec = items[index]
+            family = spec["family"]
+            if family in families:
+                continue
+            selection = spec["mask"] if mask is None else mask & spec["mask"]
+            if np.count_nonzero(selection) >= min_sample:
+                yield from candidates(
+                    size - 1, index + 1, (*labels, label),
+                    families | {family}, selection,
+                )
+
+    def roi(profit, stake):
+        return float(profit / stake * 100.0) if stake else 0.0
+
+    def ranking_key(row):
+        return row["Punteggio"], row["Profitto €"], row["ROI %"], row["Partite"]
+
+    stakes = pd.to_numeric(closed["stake"], errors="coerce").fillna(0).to_numpy()
+    profits = pd.to_numeric(closed["profit"], errors="coerce").fillna(0).to_numpy()
+    winners = closed["outcome"].eq("V").to_numpy()
+    played_odds = pd.to_numeric(closed["played_odds"], errors="coerce").to_numpy()
+    date_codes, _ = pd.factorize(pd.to_datetime(closed["date"], errors="coerce").dt.normalize())
+    source_indices = closed["_source_index"].to_numpy()
     results = []
     selections = {}
+    seen_selections = set()
+    all_candidates = (
+        candidate for size in range(1, max_filters + 1)
+        for candidate in candidates(size)
+    )
+    for candidate_number, (labels, mask) in enumerate(all_candidates, start=1):
+        # I candidati con meno filtri vengono visitati per primi.
+        signature = np.packbits(mask).tobytes()
+        if signature in seen_selections:
+            continue
+        seen_selections.add(signature)
 
-    for size in range(1, max_filters + 1):
-        for combo in combinations(items, size):
-            labels = [label for label, _ in combo]
-            specs = [spec for _, spec in combo]
+        positions = np.flatnonzero(mask)
+        n = len(positions)
+        stake = stakes[positions]
+        profit = profits[positions]
+        staked = float(stake.sum())
+        total_profit = float(profit.sum())
+        total_roi = roi(total_profit, staked)
+        win_positions = np.flatnonzero(winners[positions])
+        wins = len(win_positions)
+        win_rate = wins / n * 100.0
+        win_boundaries = np.concatenate(([-1], win_positions, [n]))
+        max_losing_streak = int(np.diff(win_boundaries).max() - 1)
 
-            families = [spec["family"] for spec in specs]
-            if len(families) != len(set(families)):
-                continue
+        validation_n = max(1, int(math.ceil(n * validation_ratio)))
+        train_n = n - validation_n
+        use_validation = train_n >= 2 and validation_n >= 2
 
-            combo_mask = specs[0]["mask"].copy()
-            for spec in specs[1:]:
-                combo_mask &= spec["mask"]
+        if use_validation:
+            train_roi = roi(profit[:train_n].sum(), stake[:train_n].sum())
+            test_roi = roi(profit[train_n:].sum(), stake[train_n:].sum())
+        else:
+            train_roi = total_roi
+            test_roi = 0.0
 
-            if int(combo_mask.sum()) < min_sample:
-                continue
+        block_rois = []
+        if n >= 6:
+            boundaries = (0, n // 3, 2 * n // 3, n)
+            block_rois = [
+                roi(profit[left:right].sum(), stake[left:right].sum())
+                for left, right in zip(boundaries, boundaries[1:])
+            ]
+        positive_blocks = sum(value > 0 for value in block_rois)
+        stability_pct = positive_blocks / len(block_rois) * 100.0 if block_rois else 0.0
+        sample_reliability = min(1.0, n / 100.0)
 
-            subset = closed.loc[combo_mask].copy()
-            n = len(subset)
-
-            validation_n = max(1, int(math.ceil(n * validation_ratio)))
-            train_n = n - validation_n
-            use_validation = train_n >= 2 and validation_n >= 2
-
-            if use_validation:
-                train_df = subset.iloc[:train_n]
-                test_df = subset.iloc[train_n:]
-                train_stats = strategy_statistics(train_df)
-                test_stats = strategy_statistics(test_df)
+        if use_validation:
+            if train_roi > 0 and test_roi > 0:
+                validation_factor = 1.0
+            elif train_roi > 0 and test_roi >= 0:
+                validation_factor = 0.80
+            elif test_roi < 0:
+                validation_factor = 0.35
             else:
-                train_stats = strategy_statistics(subset)
-                test_stats = {"closed": 0, "roi": 0}
+                validation_factor = 0.55
+        else:
+            validation_factor = 0.50
 
-            total_stats = strategy_statistics(subset)
-            stability = stability_statistics(subset)
-            sample_reliability = min(1.0, n / 100.0)
+        streak_penalty = 1 / (
+            1 + 0.12 * max_losing_streak
+        )
 
-            if use_validation:
-                if train_stats["roi"] > 0 and test_stats["roi"] > 0:
-                    validation_factor = 1.0
-                elif train_stats["roi"] > 0 and test_stats["roi"] >= 0:
-                    validation_factor = 0.80
-                elif test_stats["roi"] < 0:
-                    validation_factor = 0.35
-                else:
-                    validation_factor = 0.55
-            else:
-                validation_factor = 0.50
+        stability_factor = (
+            0.55 + 0.45 * (stability_pct / 100.0)
+            if block_rois
+            else 0.60
+        )
 
-            streak_penalty = 1 / (
-                1 + 0.12 * total_stats["max_losing_streak"]
-            )
+        roi_delta_vs_base = total_roi - baseline_roi
 
-            stability_factor = (
-                0.55 + 0.45 * (stability["stability_pct"] / 100.0)
-                if stability["total_blocks"]
-                else 0.60
-            )
+        score = (
+            total_roi * 0.35
+            + win_rate * 0.10
+            + (total_profit / 20.0) * 0.30
+            + roi_delta_vs_base * 0.25
+        )
+        score *= (
+            sample_reliability
+            * validation_factor
+            * streak_penalty
+            * stability_factor
+        )
 
-            roi_delta_vs_base = total_stats["roi"] - baseline_roi
+        if n < 30:
+            trust_label = "🔴 Esplorativa"
+        elif n < 50:
+            trust_label = "🟠 Primi segnali"
+        elif n < 100:
+            trust_label = "🟡 Interessante"
+        elif n < 200:
+            trust_label = "🟢 Abbastanza solida"
+        else:
+            trust_label = "🟢🟢 Molto più solida"
 
-            score = (
-                total_stats["roi"] * 0.35
-                + total_stats["win_rate"] * 0.10
-                + (total_stats["profit"] / 20.0) * 0.30
-                + roi_delta_vs_base * 0.25
-            )
-            score *= (
-                sample_reliability
-                * validation_factor
-                * streak_penalty
-                * stability_factor
-            )
+        strategy_id = f"S{candidate_number:05d}"
+        dates = date_codes[positions]
+        max_daily = int(np.unique(dates[dates >= 0], return_counts=True)[1].max(initial=0))
+        candidate_odds = played_odds[positions]
+        valid_odds = candidate_odds[~np.isnan(candidate_odds)]
+        average_odds = float(valid_odds.mean()) if valid_odds.size else np.nan
 
-            if n < 30:
-                trust_label = "🔴 Esplorativa"
-            elif n < 50:
-                trust_label = "🟠 Primi segnali"
-            elif n < 100:
-                trust_label = "🟡 Interessante"
-            elif n < 200:
-                trust_label = "🟢 Abbastanza solida"
-            else:
-                trust_label = "🟢🟢 Molto più solida"
+        results.append({
+            "ID": strategy_id,
+            "Strategia": " + ".join(labels),
+            "Partite": n,
+            "Max partite in un giorno": max_daily,
+            "Attendibilità": trust_label,
+            "Vinte": wins,
+            "Perse": n - wins,
+            "Win rate %": round(win_rate, 2),
+            "Quota media": round(average_odds, 2),
+            "Puntato €": round(staked, 2),
+            "Profitto €": round(total_profit, 2),
+            "ROI %": round(total_roi, 2),
+            "Utile medio / giocata €": round(total_profit / n, 2),
+            "Rendimento medio su puntata %": round(
+                total_roi, 2
+            ),
+            "ROI base %": round(baseline_roi, 2),
+            "Δ ROI vs base": round(roi_delta_vs_base, 2),
+            "Profitto / 100€": round(
+                (total_profit / staked * 100)
+                if staked else 0,
+                2,
+            ),
+            "Max perdite consecutive": max_losing_streak,
+            "Blocchi positivi": (
+                f"{positive_blocks}/{len(block_rois)}"
+                if block_rois else "n.d."
+            ),
+            "Stabilità %": round(stability_pct, 1),
+            "Peggior ROI blocco %": (
+                round(min(block_rois), 2)
+                if block_rois else None
+            ),
+            "ROI ricerca %": round(train_roi, 2),
+            "ROI verifica %": (
+                round(test_roi, 2) if use_validation else None
+            ),
+            "Partite verifica": (
+                validation_n if use_validation else 0
+            ),
+            "Validata": (
+                "✅"
+                if use_validation
+                and train_roi > 0
+                and test_roi > 0
+                else "⚠️"
+            ),
+            "Affidabilità campione %": round(sample_reliability * 100, 1),
+            "Punteggio": round(score, 2),
+        })
 
-            strategy_id = f"S{len(results)+1:05d}"
-
-            results.append({
-                "ID": strategy_id,
-                "Strategia": " + ".join(labels),
-                "Partite": total_stats["closed"],
-                "Max partite in un giorno": total_stats["max_matches_per_day"],
-                "Attendibilità": trust_label,
-                "Vinte": total_stats["wins"],
-                "Perse": total_stats["losses"],
-                "Win rate %": round(total_stats["win_rate"], 2),
-                "Quota media": round(total_stats["avg_odds"], 2),
-                "Puntato €": round(total_stats["staked"], 2),
-                "Profitto €": round(total_stats["profit"], 2),
-                "ROI %": round(total_stats["roi"], 2),
-                "Utile medio / giocata €": round(
-                    total_stats["avg_profit_per_bet"], 2
-                ),
-                "Rendimento medio su puntata %": round(
-                    total_stats["avg_profit_per_bet_pct"], 2
-                ),
-                "ROI base %": round(baseline_roi, 2),
-                "Δ ROI vs base": round(roi_delta_vs_base, 2),
-                "Profitto / 100€": round(
-                    (total_stats["profit"] / total_stats["staked"] * 100)
-                    if total_stats["staked"] else 0,
-                    2,
-                ),
-                "Max perdite consecutive": total_stats["max_losing_streak"],
-                "Blocchi positivi": (
-                    f'{stability["positive_blocks"]}/{stability["total_blocks"]}'
-                    if stability["total_blocks"] else "n.d."
-                ),
-                "Stabilità %": round(stability["stability_pct"], 1),
-                "Peggior ROI blocco %": (
-                    round(stability["worst_block_roi"], 2)
-                    if stability["total_blocks"] else None
-                ),
-                "ROI ricerca %": round(train_stats["roi"], 2),
-                "ROI verifica %": (
-                    round(test_stats["roi"], 2) if use_validation else None
-                ),
-                "Partite verifica": (
-                    test_stats["closed"] if use_validation else 0
-                ),
-                "Validata": (
-                    "✅"
-                    if use_validation
-                    and train_stats["roi"] > 0
-                    and test_stats["roi"] > 0
-                    else "⚠️"
-                ),
-                "Affidabilità campione %": round(sample_reliability * 100, 1),
-                "Punteggio": round(score, 2),
-            })
-
-            selections[strategy_id] = subset["_source_index"].tolist()
+        selections[strategy_id] = source_indices[positions].tolist()
+        if len(results) >= top_n + 512:
+            results = sorted(results, key=ranking_key, reverse=True)[:top_n]
+            selections = {row["ID"]: selections[row["ID"]] for row in results}
 
     if not results:
         return pd.DataFrame(), {}
