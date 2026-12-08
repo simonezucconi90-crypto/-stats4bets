@@ -871,6 +871,7 @@ def strategy_engine_signature(
         str(int(max_filters)),
         str(int(top_n)),
         f"{float(validation_ratio):.6f}",
+        str(STRATEGY_ODDS_RANGES),
     ])
 
     return hashlib.sha256(
@@ -1085,7 +1086,7 @@ STRATEGY_ODDS_RANGES = [
     (1.40, 1.60), (1.40, 1.80), (1.40, 2.00),
     (1.50, 1.80), (1.50, 2.00), (1.50, 2.20),
     (1.60, 2.00), (1.60, 2.20), (1.70, 2.20),
-    (1.80, 2.50),
+    (1.80, 2.50), (1.20, 1.45),
 ]
 
 
