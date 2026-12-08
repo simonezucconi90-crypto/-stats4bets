@@ -3466,10 +3466,8 @@ def build_elite_ranking(
         elite["ROI ultime 50 %"]
     )
 
-    sample_component = (
-        elite["Partite"].clip(upper=150)
-        / 150.0
-        * 100.0
+    sample_component = normalize_0_100(
+        elite["Partite"]
     )
 
     observations_component = (
@@ -6413,9 +6411,9 @@ elif page in {"🧠 Trova metodo migliore", "🔬 Studi strategie"}:
                         hide_index=True,
                     )
                     st.caption(
-                        f"Soglia Elite attuale: almeno "
-                        f"{required_elite_matches} partite concluse "
-                        f"su {len(closed)} totali (20%, minimo 100, massimo 150)."
+                        f"Per entrare in Elite servono almeno "
+                        f"{required_elite_matches} partite concluse per strategia. "
+                        f"Lo storico comprende {len(closed)} partite concluse."
                     )
 
                     decision_message = elite_decision_message(
