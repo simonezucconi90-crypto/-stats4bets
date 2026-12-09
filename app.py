@@ -17,7 +17,7 @@ import numpy as np
 import requests
 import streamlit as st
 
-st.set_page_config(page_title="Strategy Statistic Bet", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Strategy Bet", page_icon="📊", layout="wide")
 
 METHOD_COLUMNS = {
     "1X2": "flag_1x2",
@@ -332,8 +332,7 @@ def run_collector_directly():
     missing = [name for name in required if not os.environ.get(name)]
     if missing:
         raise RuntimeError(
-            "Mancano i Secrets necessari al raccoglitore diretto: "
-            + ", ".join(missing)
+            "Mancano le credenziali o le impostazioni del database necessarie al raccoglitore diretto."
         )
 
     import importlib
@@ -4255,7 +4254,7 @@ st.markdown(
             <rect x="14" y="3" width="3" height="14" rx="1"></rect>
           </svg>
         </span>
-        <span>Strategy Statistic Bet</span>
+        <span>Strategy Bet</span>
       </div>
       <span class="s4b-tag">Analisi calcio</span>
     </div>
@@ -7097,12 +7096,12 @@ elif page == "📥 Importa/Esporta":
         st.success(f"Importate {count} partite nuove.")
     df = get_matches()
     csv = df.to_csv(index=False).encode("utf-8-sig")
-    st.download_button("Scarica CSV",csv,"stats4bets.csv","text/csv")
+    st.download_button("Scarica CSV",csv,"strategy-bet.csv","text/csv")
     out = io.BytesIO()
     with pd.ExcelWriter(out,engine="openpyxl") as writer:
         df.to_excel(writer,index=False,sheet_name="Database")
         pd.DataFrame([summary(df)]).to_excel(writer,index=False,sheet_name="Statistiche")
-    st.download_button("Scarica Excel",out.getvalue(),"stats4bets.xlsx","application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
+    st.download_button("Scarica Excel",out.getvalue(),"strategy-bet.xlsx","application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
 
 elif page == "⚙️ Configurazione":
     st.subheader("⚙️ Configurazione")
