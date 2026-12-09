@@ -92,5 +92,5 @@ def read_screenshot(file_bytes: bytes) -> tuple[dict[str, Any], str]:
     data["method_flags"] = flags
 
     if not data.get("match_name") and not data["associated_method"]:
-        raise RuntimeError("Testo letto, ma struttura Stats4Bets non riconosciuta. Usa uno screenshot completo e nitido.")
+        raise RuntimeError("Testo letto, ma formato della scheda partita non riconosciuto. Usa uno screenshot completo e nitido.")
     return data, full
