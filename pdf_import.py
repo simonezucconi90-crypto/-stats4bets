@@ -109,6 +109,13 @@ def _read_sheet(sheet):
         method_text = re.sub(r"Multigol\s+1\s*[-–](?!\s*[34])",
                              f"Multigol 1-{wrapped_end[1]}", method_text, flags=re.I)
 
+    wrapped_multigol = re.search(
+        r"^[ \t]*Multigol[ \t]*\n[ \t]*Ottimo[ \t]+1\b[^\n]*\n[ \t]*1[ \t]*[-–][ \t]*([34])[ \t]*$",
+        method_rows, re.I | re.M,
+    )
+    if wrapped_multigol:
+        method_text += f" Multigol 1-{wrapped_multigol[1]}"
+
     methods = []
     for name, flag in METHODS.items():
         pattern = re.escape(name).replace(r"\-", r"\s*[-–]\s*")
