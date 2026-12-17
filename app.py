@@ -5380,6 +5380,36 @@ elif page == "➕ Nuova partita":
                     "fair_odds": "Quota reale 1", "c_fb": "CFB",
                     "allibramento_color": "Allibramento",
                 }), hide_index=True)
+                if st.checkbox("Mostra tutti i parametri", key="pdf_show_details"):
+                    details = {
+                        "date": "Data", "time": "Ora", "league": "Campionato",
+                        "round_name": "Giornata/Fase", "market": "Mercato",
+                        "pick": "Esito giocato", "selected_by_ale": "Pronostico",
+                        "opening_odds": "Quota iniziale 1", "current_odds": "Quota attuale 1",
+                        "fair_odds": "Quota reale allibrata 1", "played_odds": "Quota giocata",
+                        "prob_1": "Prob. IA 1 (%)", "prob_x": "Prob. IA X (%)",
+                        "prob_2": "Prob. IA 2 (%)", "c_aff": "C. AFF.",
+                        "c_aff_count": "Numero C. AFF.", "flbk": "FLBK", "c_fb": "CFB",
+                        "qra_qa": "QRA/QA", "qi_qa": "QI/QA", "allb": "ALLB",
+                        "mtr": "MTR", "scl": "SCL", "cal": "CAL", "status": "STATUS",
+                        "allibramento_color": "Colore allibramento",
+                        "allibramento_value": "Valore allibramento",
+                        "allibramento_avg": "Allibramento medio",
+                        "associated_method": "Metodi associati", "stake": "Puntata (€)",
+                    }
+                    selected = st.selectbox(
+                        "Partita da verificare", range(len(pending)),
+                        format_func=lambda i: f"{pending[i]['match_name']} · {pending[i]['date']} {pending[i]['time']}",
+                        key="pdf_details_match",
+                    )
+                    record = pending[selected]
+                    st.dataframe(
+                        pd.DataFrame([
+                            (label, "—" if record[field] in (None, "") else str(record[field]))
+                            for field, label in details.items()
+                        ], columns=["Parametro", "Valore"]),
+                        hide_index=True,
+                    )
                 uncertain = [
                     record["match_name"] for record in pending
                     if not all(record[field] for field in ("fair_odds", "c_fb", "allibramento_color"))
