@@ -5320,7 +5320,9 @@ elif page == "🏠 Home":
 elif page == "➕ Nuova partita":
     st.subheader("➕ Nuova partita")
     with st.expander("Importa PDF Ottimo 1", expanded=True):
-        from pdf_import import match_key, read_match_pdf
+        import importlib
+
+        import pdf_import
 
         upload_key = st.session_state.get("pdf_upload_key", "pdf_upload_0")
         previous_key = st.session_state.get("pdf_previous_upload_key")
@@ -5330,10 +5332,12 @@ elif page == "➕ Nuova partita":
             "PDF delle partite", type=["pdf"], accept_multiple_files=True, key=upload_key,
         )
         if st.button("Leggi PDF", disabled=not pdfs):
+            # Carica la versione su disco anche se Streamlit ha già importato il modulo.
+            importlib.reload(pdf_import)
             records, warnings = [], []
             for pdf in pdfs:
                 try:
-                    parsed, issues = read_match_pdf(pdf.getvalue())
+                    parsed, issues = pdf_import.read_match_pdf(pdf.getvalue())
                     records.extend(parsed)
                     warnings.extend(f"{pdf.name} · {issue}" for issue in issues)
                 except (ValueError, RuntimeError) as exc:
@@ -5352,11 +5356,11 @@ elif page == "➕ Nuova partita":
             for warning in warnings:
                 st.warning(warning)
             matches = get_matches()
-            seen = {match_key(row) for row in matches.to_dict("records")}
+            seen = {pdf_import.match_key(row) for row in matches.to_dict("records")}
             pending = []
             duplicates = 0
             for record in records:
-                key = match_key(record)
+                key = pdf_import.match_key(record)
                 if key in seen:
                     duplicates += 1
                 elif not record["current_odds"]:
