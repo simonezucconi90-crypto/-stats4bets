@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17T01:54:25.316817+00:00",
+  "generated_at": "2026-12-17T11:53:56.909533+00:00",
   "engine_signature": "3f771df0b7d29cef61e6805928fe558acab3db515cf25eb42d53327dabd25956",
   "closed_matches": 1653,
   "snapshot_count": 220,
   "history_result": {
     "ok": true,
-    "saved": true,
-    "message": "Nuovo snapshot salvato: 100 strategie."
+    "saved": false,
+    "message": "Classifica invariata: snapshot non duplicato."
   },
-  "follow_message": "Elite invariata: lo sfidante resta sotto osservazione finché non accumula abbastanza conferme e nuove partite concluse.",
+  "follow_message": "Nessun dato nuovo: stato Elite invariato.",
   "operational_label": "⚠️ DA SEGUIRE CON CAUTELA",
   "ranking": [
     {
