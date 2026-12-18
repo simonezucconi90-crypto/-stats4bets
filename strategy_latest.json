@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T00:55:52.835532+00:00",
+  "generated_at": "2026-12-18T11:34:46.967566+00:00",
   "engine_signature": "43b36c2fe00acaef389cc1ab33d83fce49d57719ec3c3f44f3e83dafe99c9044",
   "closed_matches": 1658,
   "snapshot_count": 221,
   "history_result": {
     "ok": true,
-    "saved": true,
-    "message": "Nuovo snapshot salvato: 99 strategie."
+    "saved": false,
+    "message": "Classifica invariata: snapshot non duplicato."
   },
-  "follow_message": "Cambio Elite confermato: C.FB.=GI + Quota 1.20-1.50 + Value negativo → C.FB.=GI + Quota 1.10-1.45 + Value negativo.",
+  "follow_message": "Nessun dato nuovo: stato Elite invariato.",
   "operational_label": "✅ DA SEGUIRE",
   "ranking": [
     {
