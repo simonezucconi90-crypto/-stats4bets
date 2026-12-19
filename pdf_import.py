@@ -27,7 +27,7 @@ def _number(value):
 
 def _read_sheet(sheet):
     evaluation = re.search(
-        r"(?:VALUTAZIONE\s+I\.A\.|^I\.A\.[ \t]+45°[ \t]+SERIE[ \t]+MINUTI[ \t]*$)"
+        r"(?:VALUTAZIONE\s+I\.A\.|^I\.A\.[ \t]+45°[ \t]+SERIE[ \t]+MINUTI(?:[ \t]+BOMBER)?[ \t]*$)"
         r"(.*?)(?:XG\s*-|\bSTATS\b|\bFLBK\b|FLASHBACK)",
         sheet, re.I | re.S | re.M,
     )
