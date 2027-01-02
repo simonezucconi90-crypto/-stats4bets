@@ -3883,7 +3883,7 @@ def add_allibramento_explanation_columns(df):
 
 
 
-def compare_elite_stakes(matches):
+def compare_elite_stakes(matches, exploratory=False):
     work = matches.loc[matches["outcome"].isin(["V", "P"])].copy()
     played = pd.to_numeric(work["played_odds"], errors="coerce")
     current = pd.to_numeric(work["current_odds"], errors="coerce")
@@ -3898,11 +3898,25 @@ def compare_elite_stakes(matches):
 
     # Keep every match from the same day on one side of the split.
     cutoff = work["giorno"].iloc[int(len(work) * 0.70)]
-    work["fascia"] = pd.cut(
-        work["quota"],
-        bins=[1, 1.30, 1.40, 1.50, np.inf],
-        labels=["1,01–1,30", "1,31–1,40", "1,41–1,50", "Oltre 1,50"],
-    )
+    if exploratory:
+        research_odds = work.loc[work["giorno"] < cutoff, "quota"]
+        counts = research_odds.value_counts().sort_index()
+        running = counts.cumsum()
+        eligible = running.loc[running.between(15, len(research_odds) - 15)]
+        if eligible.empty:
+            return None
+        threshold = (eligible - len(research_odds) / 2).abs().idxmin()
+        work["fascia"] = pd.cut(
+            work["quota"],
+            bins=[1, threshold, np.inf],
+            labels=[f"Fino a {threshold:g}", f"Oltre {threshold:g}"],
+        )
+    else:
+        work["fascia"] = pd.cut(
+            work["quota"],
+            bins=[1, 1.30, 1.40, 1.50, np.inf],
+            labels=["1,01–1,30", "1,31–1,40", "1,41–1,50", "Oltre 1,50"],
+        )
     work["rendimento"] = np.where(work["outcome"].eq("V"), work["quota"] - 1, -1.0)
     research = work.loc[work["giorno"] < cutoff]
     validation = work.loc[work["giorno"] >= cutoff].copy()
@@ -3912,13 +3926,19 @@ def compare_elite_stakes(matches):
     bands = research.groupby("fascia", observed=False)["rendimento"].agg(
         partite="size", roi="mean", deviazione="std"
     )
-    margin = 2 * bands["deviazione"] / np.sqrt(bands["partite"].replace(0, np.nan))
-    sufficient = bands["partite"].ge(30)
-    bands["puntata"] = np.select(
-        [sufficient & (bands["roi"] > margin), sufficient & (bands["roi"] < -margin)],
-        [25.0, 15.0],
-        default=20.0,
-    )
+    if exploratory:
+        bands["puntata"] = 20.0
+        if not np.isclose(bands["roi"].iloc[0], bands["roi"].iloc[1]):
+            bands.loc[bands["roi"].idxmax(), "puntata"] = 25.0
+            bands.loc[bands["roi"].idxmin(), "puntata"] = 15.0
+    else:
+        margin = 2 * bands["deviazione"] / np.sqrt(bands["partite"].replace(0, np.nan))
+        sufficient = bands["partite"].ge(30)
+        bands["puntata"] = np.select(
+            [sufficient & (bands["roi"] > margin), sufficient & (bands["roi"] < -margin)],
+            [25.0, 15.0],
+            default=20.0,
+        )
     validation["variabile"] = validation["fascia"].map(bands["puntata"]).astype(float)
     validation["fissa"] = 20.0
     validation["utile_fisso"] = (validation["rendimento"] * validation["fissa"]).round(2)
@@ -3954,9 +3974,19 @@ def compare_elite_stakes(matches):
 
 def show_elite_stake_comparison(matches):
     with st.expander("Puntate per fascia di quota"):
-        result = compare_elite_stakes(matches)
+        mode = st.radio(
+            "Metodo di confronto",
+            ["Esplorativo", "Prudente"],
+            horizontal=True,
+            key="elite_stake_comparison_mode",
+        )
+        exploratory = mode == "Esplorativo"
+        result = compare_elite_stakes(matches, exploratory=exploratory)
         if result is None:
-            st.info("Servono almeno 30 partite valide in ciascuno dei due periodi.")
+            message = "Servono almeno 30 partite valide in ciascuno dei due periodi."
+            if exploratory:
+                message += " Il periodo di ricerca deve anche avere almeno 15 partite per fascia, con quote diverse tra le fasce."
+            st.info(message)
             return
 
         bands, metrics, research, validation, excluded = result
@@ -3971,6 +4001,13 @@ def show_elite_stake_comparison(matches):
             - metrics["Fissa a 20 €"]["Utile netto €"]
         )
         st.metric("Differenza di utile rispetto ai 20 € fissi", f"{difference:+.2f} €")
+        if validation["variabile"].eq(20).all():
+            st.info(
+                "Tutte le partite della verifica hanno una puntata di 20 € "
+                "in entrambe le simulazioni. Per questo gli importi coincidono."
+            )
+        elif np.isclose(difference, 0):
+            st.info("Le puntate cambiano, ma i due scenari producono lo stesso utile netto.")
         st.dataframe(pd.DataFrame(metrics).T.round(2), use_container_width=True)
 
         table = bands.assign(roi=bands["roi"] * 100).rename(columns={
@@ -3983,11 +4020,22 @@ def show_elite_stake_comparison(matches):
             "differenza": "Differenza €",
         }).drop(columns="deviazione")
         st.dataframe(table.rename_axis("Quota").round(2), use_container_width=True)
+        if exploratory:
+            st.caption(
+                "Lo storico di ricerca viene diviso in due fasce di quota di "
+                "dimensione simile. La simulazione prova 25 € sulla fascia con "
+                "ROI più alto e 15 € sull’altra. A parità di ROI usa 20 € su entrambe. "
+                "È un confronto storico, non un’indicazione su quanto puntare."
+            )
+        else:
+            st.caption(
+                "La puntata cambia solo nelle fasce con almeno 30 partite di "
+                "ricerca e un rendimento medio distante da zero più di due "
+                "errori standard."
+            )
         st.caption(
-            "La simulazione usa 15/20/25 €. La puntata cambia solo nelle fasce "
-            "con almeno 30 partite di ricerca e un rendimento medio distante "
-            "da zero più di due errori standard. Il ROI indica l’utile per "
-            "100 € puntati. Il calo massimo misura la perdita dal picco precedente."
+            "Il ROI indica l’utile per 100 € puntati. Il calo massimo misura "
+            "la perdita dal picco precedente."
         )
         st.caption(
             "Simulazione sulle partite che rispettano l’Elite ufficiale attuale. "
