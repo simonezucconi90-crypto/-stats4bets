@@ -3883,6 +3883,122 @@ def add_allibramento_explanation_columns(df):
 
 
 
+def compare_elite_stakes(matches):
+    work = matches.loc[matches["outcome"].isin(["V", "P"])].copy()
+    played = pd.to_numeric(work["played_odds"], errors="coerce")
+    current = pd.to_numeric(work["current_odds"], errors="coerce")
+    work["quota"] = played.where(np.isfinite(played) & (played > 1), current)
+    work["giorno"] = pd.to_datetime(work["date"], errors="coerce").dt.normalize()
+    work = work.loc[
+        np.isfinite(work["quota"]) & (work["quota"] > 1) & work["giorno"].notna()
+    ].sort_values("giorno")
+    excluded = len(matches) - len(work)
+    if len(work) < 60:
+        return None
+
+    # Keep every match from the same day on one side of the split.
+    cutoff = work["giorno"].iloc[int(len(work) * 0.70)]
+    work["fascia"] = pd.cut(
+        work["quota"],
+        bins=[1, 1.30, 1.40, 1.50, np.inf],
+        labels=["1,01–1,30", "1,31–1,40", "1,41–1,50", "Oltre 1,50"],
+    )
+    work["rendimento"] = np.where(work["outcome"].eq("V"), work["quota"] - 1, -1.0)
+    research = work.loc[work["giorno"] < cutoff]
+    validation = work.loc[work["giorno"] >= cutoff].copy()
+    if min(len(research), len(validation)) < 30:
+        return None
+
+    bands = research.groupby("fascia", observed=False)["rendimento"].agg(
+        partite="size", roi="mean", deviazione="std"
+    )
+    margin = 2 * bands["deviazione"] / np.sqrt(bands["partite"].replace(0, np.nan))
+    sufficient = bands["partite"].ge(30)
+    bands["puntata"] = np.select(
+        [sufficient & (bands["roi"] > margin), sufficient & (bands["roi"] < -margin)],
+        [25.0, 15.0],
+        default=20.0,
+    )
+    validation["variabile"] = validation["fascia"].map(bands["puntata"]).astype(float)
+    validation["fissa"] = 20.0
+    validation["utile_fisso"] = (validation["rendimento"] * validation["fissa"]).round(2)
+    validation["utile_variabile"] = (
+        validation["rendimento"] * validation["variabile"]
+    ).round(2)
+
+    metrics = {}
+    for label, stake_col, profit_col in [
+        ("Fissa a 20 €", "fissa", "utile_fisso"),
+        ("Variabile per quota", "variabile", "utile_variabile"),
+    ]:
+        invested = validation[stake_col].sum()
+        profit = validation[profit_col].sum()
+        daily = validation.groupby("giorno")[profit_col].sum().cumsum()
+        drawdown = (daily.cummax().clip(lower=0) - daily).max()
+        metrics[label] = {
+            "Puntato €": invested,
+            "Utile netto €": profit,
+            "ROI %": 100 * profit / invested,
+            "Calo massimo a fine giornata €": drawdown,
+        }
+
+    by_band = validation.groupby("fascia", observed=False).agg(
+        partite_verifica=("rendimento", "size"),
+        utile_fisso=("utile_fisso", "sum"),
+        utile_variabile=("utile_variabile", "sum"),
+    )
+    bands = bands.join(by_band)
+    bands["differenza"] = bands["utile_variabile"] - bands["utile_fisso"]
+    return bands, metrics, research, validation, excluded
+
+
+def show_elite_stake_comparison(matches):
+    with st.expander("Puntate per fascia di quota"):
+        result = compare_elite_stakes(matches)
+        if result is None:
+            st.info("Servono almeno 30 partite valide in ciascuno dei due periodi.")
+            return
+
+        bands, metrics, research, validation, excluded = result
+        st.caption(
+            f"Ricerca su {len(research)} partite fino al "
+            f"{research['giorno'].max():%d/%m/%Y}. Verifica su {len(validation)} "
+            f"partite dal {validation['giorno'].min():%d/%m/%Y} "
+            f"al {validation['giorno'].max():%d/%m/%Y}."
+        )
+        difference = (
+            metrics["Variabile per quota"]["Utile netto €"]
+            - metrics["Fissa a 20 €"]["Utile netto €"]
+        )
+        st.metric("Differenza di utile rispetto ai 20 € fissi", f"{difference:+.2f} €")
+        st.dataframe(pd.DataFrame(metrics).T.round(2), use_container_width=True)
+
+        table = bands.assign(roi=bands["roi"] * 100).rename(columns={
+            "partite": "Partite di ricerca",
+            "roi": "ROI ricerca %",
+            "puntata": "Puntata testata €",
+            "partite_verifica": "Partite in verifica",
+            "utile_fisso": "Utile con 20 €",
+            "utile_variabile": "Utile variabile €",
+            "differenza": "Differenza €",
+        }).drop(columns="deviazione")
+        st.dataframe(table.rename_axis("Quota").round(2), use_container_width=True)
+        st.caption(
+            "La simulazione usa 15/20/25 €. La puntata cambia solo nelle fasce "
+            "con almeno 30 partite di ricerca e un rendimento medio distante "
+            "da zero più di due errori standard. Il ROI indica l’utile per "
+            "100 € puntati. Il calo massimo misura la perdita dal picco precedente."
+        )
+        st.caption(
+            "Simulazione sulle partite che rispettano l’Elite ufficiale attuale. "
+            "La verifica riguarda soltanto la puntata: la strategia Elite può "
+            "essere stata scelta anche usando quelle partite. Per la quota si usa "
+            "quella giocata, se disponibile, e altrimenti quella registrata."
+        )
+        if excluded:
+            st.caption(f"Partite escluse per data, esito o quota non validi: {excluded}.")
+
+
 def monthly_strategy_statistics(df, today=None):
     if df is None or df.empty:
         return pd.DataFrame()
@@ -6417,6 +6533,7 @@ elif page in {"🧠 Trova metodo migliore", "🔬 Studi strategie"}:
 
                     st.markdown("### 📅 Analisi mensile della tua strategia")
                     show_monthly_strategy_analysis(official_chart_matches, compact=True)
+                    show_elite_stake_comparison(official_chart_matches)
 
                     strategy_name = official_name_now
                     detail = official_chart_matches.sort_values(
